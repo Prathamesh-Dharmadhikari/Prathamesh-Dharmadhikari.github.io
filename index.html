@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prathamesh Dharmadhikari</title>
-<meta name="description" content="Prathamesh Dharmadhikari, Supply Chain Planner: MRP-driven supply planning, safety stock and lot size optimization, supplier delivery management. SAP, Excel, Power BI.">
+<meta name="description" content="Prathamesh Dharmadhikari, Supply Planner: SAP MRP, inventory and safety stock optimization, supplier delivery management. Open to supply planning roles across Europe.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -111,13 +111,6 @@ input[type=range]{width:100%;height:44px;accent-color:var(--cobalt);margin:0}
 .flow div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;border:1px solid #2b3545;border-radius:12px;padding:12px 14px}
 .flow i{width:40px;height:40px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;font-size:14px}
 .flow p{margin:2px 0 0;color:#cfd6e0;font-size:15px}
-.gloss{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.gloss details{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:0 16px}
-.gloss summary{cursor:pointer;list-style:none;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:700}
-.gloss summary::-webkit-details-marker{display:none}
-.gloss summary::after{content:"+";font-size:22px;color:var(--orangeink);font-weight:600}
-.gloss details[open] summary::after{content:"−"}
-.gloss details p{color:var(--mute);font-size:15.5px;margin:0 0 14px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .card{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--bg)}
 .card p{color:var(--mute);margin:6px 0 0;font-size:15.5px}
@@ -133,20 +126,70 @@ input[type=range]{width:100%;height:44px;accent-color:var(--cobalt);margin:0}
 footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 @media(max-width:960px){.top,.sec-head,.pane,.contact,.detail{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.sim .plot{border-right:0;border-bottom:1px solid var(--line)}.sim .side{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.gloss,.skills,.edu,.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){nav a.opt{display:none}.out{grid-template-columns:repeat(2,minmax(0,1fr))}.gloss,.skills,.edu,.grid3,.res{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.route::before{display:none}.station i{width:52px;height:52px;border-width:6px}.fig{min-height:250px}}
+.mono{width:64px;height:64px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none;box-shadow:inset 0 0 0 4px color-mix(in srgb,#fff 25%,var(--cobalt)),0 0 0 4px var(--orange)}
+.mono.sm{width:30px;height:30px;font-size:12px;box-shadow:0 0 0 2px var(--orange)}
+nav b::before{display:none}
+.hello{display:flex;align-items:center;gap:18px}
+.hi{margin:0;font-size:18px;font-weight:600;color:var(--orangeink)}
+.roles{font-size:clamp(17px,1.7vw,21px);font-weight:700;margin:14px 0 0}
+.status{display:flex;align-items:center;gap:10px;color:var(--mute);font-weight:500;margin-top:14px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 25%,transparent)}
+.about{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.atile{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:0 0 14px 14px;padding:16px 18px}
+.atile p{color:var(--mute);font-size:15.5px;margin:6px 0 0}
+.edu-list{display:grid;gap:14px}
+.edu-item{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.edu-item .yr{font-weight:800;color:var(--cobalt);white-space:nowrap}
+.edu-item h3{font-size:21px}
+.edu-item p{margin:6px 0 0}
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.toolc{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+.toolc i{width:52px;height:52px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px}
+.toolc p{color:var(--mute);font-size:15px;margin:4px 0 0}
+.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.langs div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.langs b{display:block}
+.langs span{color:var(--mute);font-size:14.5px}
+.langs i{display:block;height:6px;border-radius:3px;margin-top:10px;background:linear-gradient(90deg,var(--cobalt) var(--w),var(--line) var(--w))}
+@media(max-width:960px){.about,.langs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.about,.langs{grid-template-columns:minmax(0,1fr)}.edu-item{grid-template-columns:minmax(0,1fr);gap:6px}.hello .mono{width:52px;height:52px;font-size:18px}#skills .skills{grid-template-columns:minmax(0,1fr)!important}}
+.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--bg);box-shadow:0 0 0 4px var(--orange)}
+.navphoto{width:30px;height:30px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--orange)}
+.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;border-top:3px solid var(--ink)}
+.why div{padding:14px 16px 4px 0}
+.why strong{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:800;letter-spacing:-.01em}
+.why span{color:var(--mute);font-size:14.5px}
+.week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:w}
+.week li{position:relative;padding:58px 16px 0 0;counter-increment:w}
+.week li::before{content:counter(w);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;z-index:1}
+.week li::after{content:"";position:absolute;top:18px;left:42px;right:0;height:6px;background:var(--line)}
+.week li:last-child::after{display:none}
+.week b{font-size:18px;display:block;margin-bottom:4px}
+.week p{color:var(--mute);font-size:15.5px;margin:0}
+.skillrows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.srow{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:0 14px 14px 0;padding:16px 18px}
+.srow p{color:var(--mute);margin:6px 0 8px;font-size:15.5px}
+.srow span{font-size:13.5px;font-weight:700;color:var(--cobalt)}
+.where{display:block;font-size:13.5px;font-weight:700;color:var(--cobalt);margin-top:6px}
+@media(max-width:960px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:minmax(0,1fr);gap:14px}.week li{padding:0 0 0 58px;min-height:42px}.week li::after{display:none}.skillrows{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.photo{width:92px;height:92px}.why{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){.station i{transition:transform .2s,background .2s}.stockline{transition:d .35s}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap"><b>Prathamesh Dharmadhikari</b><a href="#try">Try planning</a><a href="#experience">Experience</a><a href="#project">Project</a><a class="opt" href="#words">Planning words</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><div class="wrap"><b><img class="navphoto" src="img/photo_sm.jpg" alt="" width="30" height="30">Prathamesh Dharmadhikari</b><a href="#about">About</a><a class="opt" href="#week">How I work</a><a href="#experience">Experience</a><a href="#project">Projects</a><a class="opt" href="#education">Education</a><a class="opt" href="#tools">Tools</a><a href="#contact">Contact</a></div></nav>
 
-<header class="band"><div class="wrap">
+<header class="band" id="home"><div class="wrap">
   <div class="top">
     <div>
-      <h1>Supply Chain Planner: the right material, at the right time, without excess stock</h1>
-      <p class="lead">3+ years in manufacturing and retail supply chains: MRP-driven supply planning, safety stock and lot size optimization, and supplier delivery management in SAP (R/3, S/4HANA). Based in Esslingen, open to relocation.</p>
+      <div class="hello"><img class="photo" src="img/photo.jpg" alt="Portrait of Prathamesh Dharmadhikari" width="132" height="132"><div><p class="hi">Hi, I'm</p><h1>Prathamesh Dharmadhikari</h1></div></div>
+      <p class="roles">Supply Planner · Material Planning · Inventory &amp; Replenishment</p>
+      <p class="lead">I turn demand into supply plans the business can rely on: the right buffers in SAP, purchase orders that arrive on time, and as little money as possible tied up in stock.</p>
+      <p class="status"><span class="dot"></span>Based in Esslingen, Germany · Open to supply planning roles across Europe</p>
       <div class="btns">
-        <a class="btn main" href="https://www.linkedin.com/in/prathamdharmadhikari29">LinkedIn profile</a>
-        <a class="btn" href="#try">Try what a planner does</a>
+        <a class="btn main" href="cv/Prathamesh_Dharmadhikari_CV.pdf" download>Download CV</a>
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn" href="https://www.linkedin.com/in/prathamdharmadhikari29">LinkedIn</a>
       </div>
     </div>
     <div class="kpis" id="kpis">
@@ -159,8 +202,36 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </div>
 </div></header>
 
-<section class="band" id="try" style="padding-top:0"><div class="wrap">
-  <div class="sim">
+<section class="band" id="about" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-head"><h2>What I bring to a supply planning team</h2><p class="mute">Supply planning experience across different industries and supply chains, in India and in Germany.</p></div>
+  <div class="about">
+    <div class="atile" style="--c:var(--cobalt)"><h3>Plans the business can trust</h3><p>MRP-based supply planning from forecasts, plans and customer orders, with shortages found before customers or operations feel them.</p></div>
+    <div class="atile" style="--c:var(--orange)"><h3>Stock that earns its place</h3><p>Safety stocks, reorder points and lot sizes set per part, so availability stays high without excess, slow-moving or obsolete stock.</p></div>
+    <div class="atile" style="--c:var(--green)"><h3>Suppliers who deliver</h3><p>Purchase orders followed up until the goods arrive: confirmations, delivery dates, expediting and supplier performance (OTIF).</p></div>
+    <div class="atile" style="--c:var(--amber)"><h3>Numbers that lead to action</h3><p>KPI reports in Excel and Power BI that show where to act: coverage, service level, backorders and slow movers.</p></div>
+  </div>
+  <div class="why">
+    <div><strong>2 countries</strong><span>planning experience in India and Germany</span></div>
+    <div><strong>4 companies</strong><span>from industrial components and home appliances to fashion and food retail</span></div>
+    <div><strong>SAP R/3 &amp; S/4HANA</strong><span>MM, SD and PP in daily planning work</span></div>
+    <div><strong>4 languages</strong><span>English C1, German B2, Hindi and Marathi</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="week"><div class="wrap">
+  <div class="sec-head"><h2>How I work: a planning week</h2><p class="mute">The routine behind high availability. These are the tasks I have done in my roles, in the order a planning week usually runs.</p></div>
+  <ol class="week">
+    <li style="--c:var(--cobalt)"><b>Check what changed</b><p>Review new demand, production plan changes and MRP exception messages. Which parts are now short, late or in excess?</p></li>
+    <li style="--c:var(--red)"><b>Solve shortages first</b><p>Prioritise parts below safety stock or with low coverage: order, expedite, or move stock between locations.</p></li>
+    <li style="--c:var(--orange)"><b>Work the open orders</b><p>Follow up purchase orders with suppliers: confirmations, quantities and delivery dates. Escalate what puts production at risk.</p></li>
+    <li style="--c:var(--amber)"><b>Align in S&amp;OE</b><p>Bring supply risks and corrective actions to the weekly meeting with demand planning, production and logistics.</p></li>
+    <li style="--c:var(--green)"><b>Improve the parameters</b><p>Review safety stocks, reorder points, lot sizes and master data, and report KPIs so the next week has fewer exceptions.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="try" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-head"><h2>The core trade-off, as a model</h2><p class="mute">Every planning decision balances availability against stock, whatever the product. This small model of one part over a year shows how service level, demand swings and lead time change that balance.</p></div>
+  <div class="sim" style="margin-top:0">
     <div class="plot">
       <h3>Try it: plan one spare part for a year</h3>
       <p class="mute" style="margin:0;font-size:15px">Move the controls. The blue line is the stock; when it hits zero, production waits for the part.</p>
@@ -190,7 +261,7 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
 </div></section>
 
 <section class="band" id="experience" style="border-top:1px solid var(--line)"><div class="wrap">
-  <div class="sec-head"><h2>Experience</h2><p class="mute">Four stations, from production planning in India to supply planning and supplier management in German manufacturing and retail. Click a station to see what I did there.</p></div>
+  <div class="sec-head"><h2>Experience</h2><p class="mute">Four roles, from production planning in India to supply planning in German manufacturing and retail. Click a station for the challenge, what I did and the result.</p></div>
   <div class="route" role="tablist" aria-label="Employers" id="route"></div>
   <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
 </div></section>
@@ -257,43 +328,66 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1p
   </div>
 </div></section>
 
-<section class="band" id="words" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-head"><h2>Planning words, explained</h2><p class="mute">New to supply chain? Click any term.</p></div>
-  <div class="gloss" id="gloss"></div>
-</div></section>
-
-<section class="band" id="skills"><div class="wrap">
-  <h2>Skills and education</h2>
-  <div class="skills">
-    <div style="--c:var(--cobalt)"><h3>Planning</h3><div class="chips"><span>MRP</span><span>Safety stock &amp; lot size optimization</span><span>Demand &amp; supply planning</span><span>Inventory optimization</span><span>Material coverage &amp; shortage management</span><span>Exception management</span><span>S&amp;OP / S&amp;OE</span></div></div>
-    <div style="--c:var(--orange)"><h3>Operations</h3><div class="chips"><span>Supplier delivery management</span><span>Supplier performance (OTIF)</span><span>Procure-to-pay</span><span>Master data management</span><span>Purchasing</span><span>Inbound logistics</span><span>Order management</span></div></div>
-    <div style="--c:var(--green)"><h3>Tools</h3><div class="chips"><span>SAP R/3, S/4HANA (MM, SD, PP)</span><span>Excel</span><span>PowerPoint</span><span>Power BI (DAX)</span><span>Tableau</span><span>SQL</span><span>Python &amp; Streamlit (project)</span></div></div>
-  </div>
-  <div class="edu">
-    <div class="card"><h3>MBA, Business Administration &amp; Engineering</h3><p>Operational Excellence · Hof University of Applied Sciences · 2022 – 2025</p><p><b style="color:var(--ink)">Master's thesis:</b> Optimizing ultra-fast delivery in q-commerce: the role of micro-warehousing and gig workers in the retail industry</p></div>
-    <div class="card"><h3>Bachelor of Mechanical Engineering</h3><p>University of Pune · 2017 – 2020</p></div>
-    <div class="card"><h3>Languages</h3><p>English C1 · German B2 · Hindi and Marathi native</p></div>
-  </div>
-  <h3 style="margin:34px 0 12px">Further projects</h3>
-  <!-- To add a project: copy one <div class="card">...</div> line below, paste it under the last one and change the title and text. -->
+<section class="band" id="more"><div class="wrap">
+  <div class="sec-head"><h2>Further projects</h2><p class="mute">Practical and academic work on planning, inventory and supplier performance.</p></div>
   <div class="grid3">
+    <!-- To add a project: copy one <div class="card">...</div> line below, paste it under the last one and change the title and text. -->
     <div class="card"><h3>SAP-driven supply planning dashboard</h3><p>End-to-end supply planning, replenishment and inventory optimization based on SAP data.</p></div>
     <div class="card"><h3>MRP planning parameter optimization</h3><p>Setting safety time, safety stock, reorder points and lot sizes to balance stock and availability.</p></div>
     <div class="card"><h3>Procurement KPI dashboard</h3><p>Supplier performance monitoring: on-time delivery, order confirmations and delivery reliability.</p></div>
   </div>
 </div></section>
 
+<section class="band" id="education" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-head"><h2>Education</h2><p class="mute">Engineering foundation, followed by a business and operations master's degree in Germany.</p></div>
+  <div class="edu-list">
+    <div class="edu-item"><div class="yr">10/2022 – 10/2025</div><div><h3>Master's in Business Administration &amp; Engineering (Operational Excellence)</h3><p class="mute">Hof University of Applied Sciences · Hof, Germany</p><p><b>Master's thesis:</b> Optimizing ultra-fast delivery in q-commerce: the role of micro-warehousing and gig workers in the retail industry</p></div></div>
+    <div class="edu-item"><div class="yr">07/2017 – 10/2020</div><div><h3>Bachelor's in Mechanical Engineering</h3><p class="mute">University of Pune · Pune, India</p></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="sec-head"><h2>Skills</h2><p class="mute">What I can take over in a supply planning team from day one, and where I have done it.</p></div>
+  <div class="skillrows">
+    <div class="srow" style="--c:var(--cobalt)"><h3>Material requirements planning</h3><p>Turning production plans and customer orders into purchase requirements with MRP; shortage and exception management.</p><span>Seimitsu · BSH</span></div>
+    <div class="srow" style="--c:var(--orange)"><h3>Inventory and parameter optimization</h3><p>Safety stock, safety time, reorder points and lot sizes per part; reducing excess, slow-moving and obsolete stock.</p><span>Seimitsu · BSH · portfolio project</span></div>
+    <div class="srow" style="--c:var(--green)"><h3>Supplier delivery management</h3><p>Order confirmations, delivery schedules, expediting and supplier performance (OTIF).</p><span>BSH · Seimitsu · Hugo Boss</span></div>
+    <div class="srow" style="--c:var(--amber)"><h3>Replenishment and allocation</h3><p>Distributing stock across locations by demand, and moving it from slow to fast sellers.</p><span>Hugo Boss · EDEKA</span></div>
+    <div class="srow" style="--c:var(--red)"><h3>S&amp;OP / S&amp;OE</h3><p>Presenting supply risks and corrective actions to demand planning, production and logistics.</p><span>BSH</span></div>
+    <div class="srow" style="--c:var(--cobalt)"><h3>Procure-to-pay and master data</h3><p>Purchase orders, goods receipt, invoice verification, blocked invoices; clean material and supplier master data.</p><span>Seimitsu · BSH · Hugo Boss</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="tools" style="background:var(--panel)"><div class="wrap">
+  <div class="sec-head"><h2>Tools</h2><p class="mute">The systems I plan in, what I use them for and where.</p></div>
+  <div class="tools-grid">
+    <div class="toolc" style="--c:var(--cobalt)"><i>SAP</i><div><h3>SAP R/3 and S/4HANA</h3><p>MM, SD, PP. MRP planning, purchase orders, goods receipt, invoice verification, master data and planning parameters.</p><span class="where">Daily at Seimitsu, BSH and Hugo Boss</span></div></div>
+    <div class="toolc" style="--c:var(--green)"><i>XL</i><div><h3>Excel</h3><p>Rolling 12-month material plans, coverage and KPI reports, planning models with 40,000+ formulas.</p><span class="where">Every role</span></div></div>
+    <div class="toolc" style="--c:var(--amber)"><i>BI</i><div><h3>Power BI</h3><p>KPI dashboards with DAX: service level, coverage, slow movers, OTIF; what-if and drill-through.</p><span class="where">Seimitsu · portfolio project</span></div></div>
+    <div class="toolc" style="--c:var(--orange)"><i>Py</i><div><h3>Python and Streamlit</h3><p>Stock projection, excess stock, supplier OTD and forecast accuracy, with an AI assistant.</p><span class="where">Portfolio project</span></div></div>
+    <div class="toolc" style="--c:var(--red)"><i>SQL</i><div><h3>SQL and Tableau</h3><p>Querying and combining planning data; visual reporting.</p><span class="where">Reporting and analysis</span></div></div>
+    <div class="toolc" style="--c:var(--cobalt)"><i>PPT</i><div><h3>PowerPoint</h3><p>Supply risk and corrective action updates for S&amp;OE meetings.</p><span class="where">BSH</span></div></div>
+  </div>
+  <h3 style="margin:34px 0 14px">Languages</h3>
+  <div class="langs">
+    <div><b>English</b><span>C1 · fluent</span><i style="--w:85%"></i></div>
+    <div><b>German</b><span>B2 · upper intermediate</span><i style="--w:65%"></i></div>
+    <div><b>Hindi</b><span>Native</span><i style="--w:100%"></i></div>
+    <div><b>Marathi</b><span>Native</span><i style="--w:100%"></i></div>
+  </div>
+</div></section>
+
 <section class="band dark" id="contact"><div class="wrap contact">
-  <div><h2>Looking for a supply chain or material planning role</h2><p class="mute" style="margin-top:12px">Anywhere in Germany. I'm happy to walk you through the project in a short call.</p>
+  <div><h2>Looking for a supply planner role in Europe</h2><p class="mute" style="margin-top:12px">Supply, material, inventory or replenishment planning, in any industry. Based in Germany and open to relocation. I'm happy to walk you through my work in a short call.</p>
   <div class="btns"><a class="btn" style="background:#ff6a13;border-color:#ff6a13;color:#1a0b00" href="https://www.linkedin.com/in/prathamdharmadhikari29">Message me on LinkedIn</a></div></div>
   <dl>
     <dt>Email</dt><dd><span id="mail">prathamdharmadhikari99@gmail.com</span><button class="copy" type="button" id="copymail">Copy</button></dd>
     <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/prathamdharmadhikari29">linkedin.com/in/prathamdharmadhikari29</a></dd>
     <dt>GitHub</dt><dd><a href="https://github.com/Prathamesh-Dharmadhikari">github.com/Prathamesh-Dharmadhikari</a></dd>
-    <dt>Location</dt><dd>Esslingen, Germany · open to relocation</dd>
+    <dt>Location</dt><dd>Esslingen, Germany · open to relocation in Europe</dd>
   </dl>
 </div></section>
-<footer><div class="wrap">Prathamesh Dharmadhikari · Supply Chain Planner · The simulator and project use synthetic data.</div></footer>
+<footer><div class="wrap">Prathamesh Dharmadhikari · Supply Planner · The simulator and project use synthetic data.</div></footer>
 
 <script>
 {
@@ -310,15 +404,15 @@ document.querySelectorAll('.kpi').forEach(b=>b.addEventListener('click',()=>show
 showStory(0);
 
 const jobs=[
- {k:"EDEKA",n:"EDEKA",full:"EDEKA",when:"10/2025 – today",place:"Filderstadt",role:"Supply Chain Coordinator (part time)",plain:"I keep the store supplied without over-ordering: I check stock, place orders, receive deliveries and fix stock differences.",res:"91% → 97%",resl:"inventory accuracy",b:["Monitored and optimized inventory levels across 200+ SKUs and placed replenishment orders through the MDE ordering system.","Improved inventory accuracy from 91% to 97% by verifying 6+ weekly inbound deliveries against goods receipts and invoices and correcting stock discrepancies in the system.","Developed KPI reports on open orders, incoming deliveries, safety stock levels, material coverage and run-out situations."],t:["MDE ordering","Inventory control","Goods receipt","KPI reporting","Excel"]},
- {k:"HB",n:"HUGO BOSS",full:"HUGO BOSS AG",when:"02/2025 – 08/2025",place:"Metzingen",role:"Merchandise & Supply Chain Management – Intern",plain:"I made sure 40+ locations had the right products: following up suppliers on deliveries, deciding how much each location gets, and moving stock to where it sells.",res:">98%",resl:"product availability across 40+ locations",b:["Monitored open orders and followed up with international suppliers on delivery dates, quantities and order confirmations to ensure on-time delivery.","Managed the supply of 3,000+ SKUs by allocating and replenishing across the DACH region, maintaining more than 98% product availability.","Optimized inventory across 40+ locations by analyzing SKU demand and coordinating stock transfers from slow- to fast-moving locations.","Prepared KPI reports (sell-through, material coverage, inventory levels) to identify fast and slow movers, replenishment needs, shortages and run-out situations.","Maintained system parameters and material master data and resolved 150+ IDoc errors in SAP per week."],t:["SAP","Supplier follow-up","Allocation & replenishment","KPI reporting"]},
- {k:"BSH",n:"BSH",full:"Bosch and Siemens Home Appliances",when:"10/2023 – 01/2025",place:"Munich",role:"Global Supply Chain Management – Intern → Working Student",plain:"I made sure the raw materials for home appliances arrived in time: managing purchase orders with suppliers, planning 12 months ahead and setting the planning parameters in SAP.",res:">95%",resl:"raw material availability for production",b:["Managed open purchase orders in SAP and coordinated every two weeks with suppliers on delivery schedules, quantities and confirmations, ensuring more than 95% raw material availability.","Developed a rolling 12-month material requirements plan in Excel integrating demand forecast, inventory levels, lead times and the production plan.","Maintained master data of 28 suppliers (payment terms, lead times, order data) and adjusted MRP parameters in SAP: safety time, safety stock, reorder points and EOQ.","Analyzed inventory levels and forecast deviations and presented supply risks and corrective actions in weekly S&OE meetings with demand planning, production and logistics.","Developed KPI reports on OTIF, service level, backorders and material coverage to monitor and improve supplier performance."],t:["SAP","MRP parameters","S&OE","OTIF","Excel"]},
- {k:"SPD",n:"Seimitsu",full:"Seimitsu Patterns & Dies",when:"01/2021 – 09/2022",place:"Pune, India",role:"Supply Chain Planner",plain:"I planned the materials for a manufacturer: what to buy, how much and when, so production never waited and the warehouse didn't overflow.",res:"4.5 → 6.0",resl:"inventory turnover",b:["Planned supply requirements for 800+ components via MRP based on production plans and customer orders, maintaining 95% material availability.","Maintained material master data and planning parameters (safety stock, reorder points, lot sizes) to balance inventory, service level and cost.","Improved inventory turnover from 4.5 to 6.0 by adjusting replenishment quantities and reducing excess, slow-moving and obsolete stock.","Monitored 20+ open POs weekly in SAP, followed up with suppliers and prioritized critical orders to meet production deadlines.","Posted goods receipts and verified invoices in SAP, cleared blocked invoices and coordinated corrections with suppliers and accounts payable.","Built automated KPI reports in Power BI from Excel and SAP data (safety stock coverage, service level, slow-moving stock, OTIF) and recommended corrective actions."],t:["SAP MRP","Procure-to-pay","Power BI","Master data"]}];
+ {k:"EDEKA",n:"EDEKA",full:"EDEKA",when:"10/2025 – today",place:"Filderstadt, Germany",role:"Supply Chain Coordinator (part time)",ch:"In retail, an empty shelf is a lost sale, and stock that only exists in the system hides real shortages.",b:["Order replenishment for 200+ products through the MDE ordering system, based on stock and sales.","Check every inbound delivery against goods receipt and invoice, and correct differences in the system.","Report open orders, incoming deliveries, safety stock and coverage, so run-outs are visible early."],res:"91% → 97%",resl:"inventory accuracy",t:["MDE ordering","Goods receipt","Inventory control","Excel reporting"]},
+ {k:"HB",n:"HUGO BOSS",full:"HUGO BOSS AG",when:"02/2025 – 08/2025",place:"Metzingen, Germany",role:"Merchandise & Supply Chain Management – Intern",ch:"3,000+ products and 40+ locations in the DACH region: the right article had to be in the right place, while stock elsewhere sat unsold.",b:["Allocated and replenished stock across the DACH region based on demand, inventory and store profiles.","Moved stock from slow- to fast-selling locations instead of buying more.","Followed up international suppliers on dates, quantities and confirmations.","Kept SAP master data and parameters clean, resolving 150+ IDoc errors a week."],res:">98%",resl:"product availability",t:["SAP","Allocation & replenishment","Stock transfers","KPI reporting"]},
+ {k:"BSH",n:"BSH",full:"Bosch and Siemens Home Appliances",when:"10/2023 – 01/2025",place:"Munich, Germany",role:"Global Supply Chain Management – Intern → Working Student",ch:"Appliance production depends on raw materials from many suppliers, and one late part can stop a line.",b:["Planned 12 months ahead with a rolling material requirements plan (forecast, stock, lead times, production plan).","Managed open purchase orders in SAP and aligned delivery schedules with suppliers every two weeks.","Maintained master data for 28 suppliers and tuned MRP parameters: safety time, safety stock, reorder points, EOQ.","Presented supply risks and corrective actions in weekly S&OE meetings; reported OTIF, service level and backorders."],res:">95%",resl:"raw material availability for production",t:["SAP MRP","Supplier management","S&OE","OTIF reporting"]},
+ {k:"SPD",n:"Seimitsu",full:"Seimitsu Patterns & Dies",when:"01/2021 – 09/2022",place:"Pune, India",role:"Supply Chain Planner",ch:"800+ components for production, with too much stock on some parts and shortages on others.",b:["Planned requirements via MRP from production plans and customer orders.","Re-set safety stocks, reorder points and lot sizes to balance stock, service and cost.","Cut excess, slow-moving and obsolete stock by adjusting replenishment quantities.","Ran the procure-to-pay steps in SAP: PO follow-up, goods receipt and invoice verification.","Built Power BI KPI reports (coverage, service level, slow movers, OTIF) to find root causes."],res:"4.5 → 6.0",resl:"inventory turnover, with 95% material availability",t:["SAP MRP","Procure-to-pay","Power BI","Master data"]}];
 $('route').innerHTML=jobs.map((j,i)=>`<button class="station" type="button" role="tab" aria-selected="false" data-j="${i}"><i>${esc(j.k)}</i><b>${esc(j.n)}</b><span>${esc(j.when)}</span></button>`).join('');
 const showJob=i=>{const j=jobs[i];
  document.querySelectorAll('.station').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.j===i)));
- $('detail').innerHTML=`<div><h3 style="font-size:24px">${esc(j.role)}</h3><p class="mute" style="margin:4px 0 14px">${esc(j.full)} · ${esc(j.place)} · ${esc(j.when)}</p><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
- <div><div class="plain"><b>In plain words</b><p style="margin:6px 0 0">${esc(j.plain)}</p></div><div class="bigres">${esc(j.res)}</div><p class="mute" style="margin:2px 0 0">${esc(j.resl)}</p><div class="chips">${j.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`};
+ $('detail').innerHTML=`<div><h3 style="font-size:24px">${esc(j.role)}</h3><p class="mute" style="margin:4px 0 14px">${esc(j.full)} · ${esc(j.place)} · ${esc(j.when)}</p><div class="plain"><b>The challenge</b><p style="margin:6px 0 0">${esc(j.ch)}</p></div><p style="margin:16px 0 0;font-weight:700">What I did</p><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <div><p style="margin:0;font-weight:700">Result</p><div class="bigres" style="margin-top:4px">${esc(j.res)}</div><p class="mute" style="margin:2px 0 0">${esc(j.resl)}</p><p style="margin:20px 0 0;font-weight:700">Tools and methods</p><div class="chips">${j.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`};
 document.querySelectorAll('.station').forEach(b=>b.addEventListener('click',()=>showJob(+b.dataset.j)));
 showJob(0);
 
@@ -327,8 +421,6 @@ tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;
 const shots=[["img/powerbi_policy.jpg","Inventory policy: are we holding the right stock?"],["img/powerbi_alerts.jpg","Reorder alerts: what needs action today?"],["img/powerbi_detail.jpg","Part detail: why does this part have this safety stock?"]];
 document.querySelectorAll('#thumbs button').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;$('shotimg').src=shots[i][0];$('shotimg').alt='Power BI page: '+shots[i][1];$('shotcap').textContent=shots[i][1];document.querySelectorAll('#thumbs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
 
-const terms=[["Safety stock","Extra stock kept as a buffer for when demand is higher or a delivery is later than expected."],["Reorder point","The stock level at which a new order is placed, so it arrives before the safety stock is used up."],["Lead time","The time between placing an order and receiving the goods."],["Service level","How often demand can be fully covered from stock, for example 95 out of 100 weeks."],["ABC / XYZ","Sorting parts by value (A = most valuable) and by how predictable their demand is (X = most stable)."],["MRP","Material Requirements Planning: the SAP function that calculates what to buy or produce, how much and when."],["Inventory turnover","How many times a year the stock is used up and refilled. Higher means less money tied up."],["OTIF","On Time In Full: the share of deliveries that arrive on the promised date with the full quantity."],["S&OP / S&OE","Monthly (S&OP) and weekly (S&OE) meetings where sales, production and planning agree on plans and fix problems."]];
-$('gloss').innerHTML=terms.map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join('');
 
 $('copymail').addEventListener('click',async e=>{try{await navigator.clipboard.writeText($('mail').textContent);e.target.textContent='Copied'}catch(_){e.target.textContent='Select and copy'}});
 
