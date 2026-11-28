@@ -4,473 +4,567 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prathamesh Dharmadhikari</title>
-<meta name="description" content="Prathamesh Dharmadhikari, Supply Planner: SAP MRP, inventory and safety stock optimization, supplier delivery management. Open to supply planning roles across Europe.">
+<meta name="description" content="Prathamesh Dharmadhikari, Supply Planner: SAP MRP, inventory and safety stock optimization, supplier delivery management. Open to full-time opportunities in demand and supply planning, inventory management and replenishment planning.">
+<meta name="theme-color" content="#0b1f3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a planner's portfolio for hiring managers and HR, calm, exact, friendly to non-planners
-   IDEA a planning control board: one live stock line kept between safety stock and the reorder point; the career is a route of stations
-   PICTURE an interactive "plan one part" simulator: drag service level, demand swings and lead time, watch stock, stock-outs and euros change
-   COLOUR white ground, ink #0f1720, cobalt #1f4fff (stock, links), safety orange #ff6a13 (safety stock, highlights), status red/amber/green only for status; night #0b0f16
-   TYPE Figtree 800 for titles + Figtree
-   LAYOUT laptop: title left with figures right, simulator full width beneath; drill-down panels under clickable items; phone: one column, controls under the chart */
-:root{color-scheme:light;--bg:light-dark(#ffffff,#0b0f16);--ink:light-dark(#0f1720,#eef2f7);--mute:light-dark(#566170,#a4afbd);--line:light-dark(#e2e6ec,#232b37);--panel:light-dark(#f4f6f9,#131a24);--cobalt:light-dark(#1f4fff,#6d8dff);--orange:#ff6a13;--orangeink:light-dark(#c74300,#ff8a45);--red:#e5352b;--amber:#f5a300;--green:#12a150;--deep:#0f1720}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-a{color:var(--cobalt)}
+/* VOICE professional portfolio for supply planning roles, calm and confident
+   IDEA a corporate profile in navy and gold, with one working planning model inside it
+   PICTURE portrait in a gold ring in a navy hero; later the live stock model
+   COLOUR navy #0b1f3a, gold #d4af37, white and light grey #f4f6f9; status red only for stock-outs
+   TYPE Manrope for headings + DM Sans for text
+   LAYOUT centred section headings; timelines for education and experience; card grids; phone: one column */
+:root{--navy:#0b1f3a;--navy2:#132e50;--gold:#d4af37;--goldink:#a27e16;--white:#fff;--light:#f4f6f9;--text:#263447;--muted:#5f6e82;--border:#e5eaf0;--shadow:0 12px 35px rgba(11,31,58,.08);--red:#d7382d;color-scheme:light}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--text);background:var(--white);line-height:1.7;font-size:16px;overflow-x:clip}
+h1,h2,h3,h4{font-family:'Manrope',system-ui,sans-serif;line-height:1.25;text-wrap:balance}
+a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
-button{font:inherit;color:inherit}
-.wrap{max-width:1240px;margin:0 auto}
-.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
-nav b{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:10px}
-nav b::before{content:"";width:14px;height:14px;border-radius:50%;border:4px solid var(--orange)}
-nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 2px}
-nav a:hover,nav a:focus-visible{color:var(--cobalt)}
-h1,h2,h3{font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h1{font-size:clamp(36px,5vw,56px)}
-h2{font-size:clamp(28px,3.4vw,40px)}
-h3{font-size:20px;letter-spacing:-.01em}
-p{margin:0 0 12px}
-.mute{color:var(--mute)}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:620px;margin-top:16px}
-.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px;align-items:center}
-.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
-.btn.main{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
-.btn:hover,.btn:focus-visible,.chipbtn:focus-visible,.tab:focus-visible,.station:focus-visible,.kpi:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.kpi{text-align:left;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg);cursor:pointer;position:relative}
-.kpi strong{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
-.kpi span{color:var(--mute);font-size:14.5px;display:block}
-.kpi em{font-style:normal;font-size:13px;font-weight:700;color:var(--cobalt)}
-.kpi[aria-pressed=true]{border-color:var(--cobalt);box-shadow:inset 0 0 0 1px var(--cobalt);background:color-mix(in srgb,var(--cobalt) 6%,var(--bg))}
-.story{grid-column:1/-1;border-left:4px solid var(--orange);padding:12px 16px;background:var(--panel);border-radius:0 12px 12px 0;font-size:15.5px}
-.story b{display:block;margin-bottom:4px}
-.sim{margin-top:40px;border:1px solid var(--line);border-radius:18px;background:var(--panel);display:grid;grid-template-columns:minmax(0,1fr) 300px}
-.sim .plot{padding:20px 20px 10px;border-right:1px solid var(--line)}
-.sim .side{padding:20px;display:grid;gap:16px;align-content:start}
-.sim h3{margin-bottom:4px}
+button,input,textarea{font:inherit}
+.container{width:min(1120px,calc(100% - 32px));margin:auto}
+section{padding:88px 0}
+.section-heading{text-align:center;margin-bottom:46px}
+.section-heading>span{color:var(--goldink);font-size:clamp(16px,1.6vw,19px);font-weight:700;letter-spacing:.05em}
+.section-heading h2{color:var(--navy);font-size:clamp(28px,4vw,38px);margin:8px 0}
+.section-heading p{color:var(--muted);max-width:660px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 22px;border-radius:7px;font-weight:700;transition:.25s;border:1px solid transparent;cursor:pointer}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:#e5c65b;transform:translateY(-2px)}
+.btn-outline{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn:focus-visible,.nav-links a:focus-visible,.kfact:focus-visible,.seg button:focus-visible,.thumbs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+nav{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 15px rgba(0,0,0,.05)}
+.nav-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:inline-flex;align-items:center;gap:10px;font:800 19px 'Manrope',sans-serif;color:var(--navy);white-space:nowrap}
+.logo span{color:var(--goldink)}
+.logo img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.nav-links{display:flex;gap:22px;align-items:center}
+.nav-links a{font-size:14px;font-weight:600;color:var(--navy);padding:8px 0}
+.nav-links a:hover{color:var(--goldink)}
+.menu-btn{display:none;background:none;border:1px solid var(--border);border-radius:8px;width:44px;height:44px;color:var(--navy);cursor:pointer}
+
+.hero{background:linear-gradient(120deg,#091b32,#153657);color:#fff;padding:90px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:460px;height:460px;border:1px solid rgba(212,175,55,.2);border-radius:50%;right:-130px;top:-170px}
+.hero::after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(212,175,55,.12);border-radius:50%;left:-120px;bottom:-160px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);gap:55px;align-items:center;position:relative;z-index:1}
+.hero-label{color:var(--gold);font-size:14px;font-weight:700;letter-spacing:.06em}
+.hero h1{font-size:clamp(38px,6vw,62px);margin:14px 0 10px;letter-spacing:-.01em}
+.hero h1 .gold{color:var(--gold)}
+.hero .role{font-size:clamp(17px,2vw,20px);color:#d8e1ec;font-weight:500;font-family:'DM Sans',sans-serif}
+.hero p.intro{color:#c3d0df;max-width:640px;margin:20px 0 28px;font-size:17px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:10px 26px;flex-wrap:wrap;margin-top:32px;color:#d4dce6;font-size:14.5px}
+.hero-meta div{display:flex;align-items:center;gap:8px}
+.hero-meta .ico{color:var(--gold)}
+.profile-frame{width:min(300px,100%);aspect-ratio:1;margin:auto;border:5px solid var(--gold);border-radius:50%;overflow:hidden;background:#e9edf2;box-shadow:0 0 0 12px rgba(212,175,55,.13)}
+.profile-frame img{width:100%;height:100%;object-fit:cover;object-position:center}
+.profile-note{text-align:center;color:#d4dce6;font-size:14px;margin-top:24px}
+
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+
+.alt{background:var(--light)}
+.timeline{max-width:880px;margin:auto;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:#e6d59e}
+.timeline-item{position:relative;padding:0 0 30px 44px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item::before{content:"";position:absolute;left:2px;top:8px;width:16px;height:16px;background:var(--gold);border:3px solid #fff;box-shadow:0 0 0 2px var(--gold);border-radius:50%}
+.timeline-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:24px;box-shadow:var(--shadow)}
+.timeline-card h3{color:var(--navy);font-size:19px}
+.timeline-card .org{font-weight:700;color:var(--text);margin-top:2px}
+.timeline-card .date{color:var(--goldink);font-weight:700;font-size:14px;margin:4px 0 0}
+.timeline-card .location{color:var(--muted);font-size:14px}
+.timeline-card ul{padding-left:20px;margin-top:12px;color:var(--muted)}
+.timeline-card li{margin:5px 0}
+.timeline-card .challenge{background:var(--light);border-radius:8px;padding:10px 14px;margin-top:12px;color:var(--text);font-size:15px}
+.timeline-card .challenge b{color:var(--goldink)}
+.result{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+.result strong{font:800 24px 'Manrope',sans-serif;color:var(--navy);white-space:nowrap}
+.result span{color:var(--muted);font-size:14.5px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{background:#eef2f7;color:var(--navy);font-size:13px;padding:5px 10px;border-radius:5px;font-weight:600}
+
+.sim{display:grid;grid-template-columns:minmax(0,1fr) 300px;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.sim .plot{padding:22px 22px 12px}
+.sim .side{padding:22px;background:var(--light);display:grid;gap:18px;align-content:start;border-left:1px solid var(--border)}
+.sim h3{color:var(--navy);font-size:19px}
 .fig{position:relative;min-height:320px;margin-top:8px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
-svg text{font:600 13.5px Figtree,system-ui,sans-serif;paint-order:stroke;stroke:var(--panel);stroke-width:4px}
-.ctl label{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px}
-.ctl output{color:var(--cobalt);font-weight:800;white-space:nowrap}
-.ctl small{display:block;color:var(--mute);font-size:13.5px;line-height:1.4;margin-top:2px}
-input[type=range]{width:100%;height:44px;accent-color:var(--cobalt);margin:0}
-.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--bg);margin-top:6px}
-.seg button{flex:1;min-height:38px;border:0;border-radius:999px;background:transparent;font-weight:600;cursor:pointer;font-size:14.5px}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+svg text{font:600 13.5px 'DM Sans',sans-serif;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.ctl label,.ctl .lbl{display:flex;justify-content:space-between;gap:10px;font-weight:700;color:var(--navy);font-size:15px}
+.ctl output{color:var(--goldink);white-space:nowrap}
+.ctl small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:2px}
+input[type=range]{width:100%;height:44px;accent-color:var(--navy)}
+.seg{display:flex;border:1px solid var(--border);border-radius:8px;padding:3px;background:#fff;margin-top:6px}
+.seg button{flex:1;min-height:38px;border:0;border-radius:6px;background:transparent;font-weight:600;cursor:pointer;color:var(--navy)}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.verdict{margin:12px 0 4px;font-weight:500}
 .out{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:10px}
 .out div{border-top:3px solid var(--c);padding-top:8px}
-.out strong{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:800;white-space:nowrap}
-.out span{font-size:13.5px;color:var(--mute)}
-.verdict{margin:14px 0 6px;font-size:16px;font-weight:500}
-.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:end;margin-bottom:28px}
-.sec-head p{margin:0}
-.route{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-bottom:22px}
-.route::before{content:"";position:absolute;left:12%;right:12%;top:26px;height:10px;border-radius:5px;background:linear-gradient(90deg,var(--cobalt),var(--orange))}
-.station{position:relative;border:0;background:transparent;cursor:pointer;padding:0 6px 6px;text-align:center;display:grid;justify-items:center;gap:4px}
-.station i{width:62px;height:62px;border-radius:50%;background:var(--bg);border:7px solid var(--ink);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px;z-index:1}
-.station[aria-selected=true] i{background:var(--orange);border-color:var(--orange);color:#fff;transform:scale(1.08)}
-.station b{font-size:16.5px;line-height:1.2}
-.station span{font-size:13.5px;color:var(--mute)}
-.detail{border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px}
-.detail .plain{background:var(--panel);border-radius:14px;padding:16px 18px}
-.detail .plain b{color:var(--orangeink)}
-.detail ul{margin:10px 0 0;padding-left:20px}
-.detail li{margin-bottom:7px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14.5px;background:var(--bg)}
-.bigres{font-size:clamp(30px,3.6vw,42px);font-weight:800;letter-spacing:-.02em;color:var(--cobalt);line-height:1.1;margin-top:14px}
-.dark{background:var(--deep);color:#eef2f7}
-.dark .mute{color:#a4afbd}
-.dark a{color:#9db3ff}
-.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
-.tab{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #344052;background:transparent;color:#eef2f7;font-weight:700;cursor:pointer}
-.tab[aria-selected=true]{background:var(--orange);border-color:var(--orange);color:#1a0b00}
-.pane{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}
-.pane[hidden]{display:none}
-.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
-.res div{border-top:4px solid var(--c);padding-top:8px}
-.res strong{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;white-space:nowrap}
-.res span{color:#a4afbd;font-size:14.5px}
-.box2{border:1px solid #2b3545;border-radius:14px;padding:16px 18px;margin-top:12px}
-.box2 h3{font-size:16px;margin-bottom:6px;color:#ffb07f}
-.box2 ul{margin:0;padding-left:20px;color:#cfd6e0}
-.shot img{border-radius:12px;border:1px solid #2b3545}
-.shot figcaption{color:#a4afbd;font-size:14px;margin-top:8px}
+.out strong{display:block;font:800 clamp(20px,2.2vw,24px) 'Manrope',sans-serif;color:var(--navy);white-space:nowrap}
+.out span{font-size:13.5px;color:var(--muted)}
+
+.skills-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.service-card i .ico{width:24px;height:24px}
+.service-card{padding:30px 26px}
+.skill-card,.service-card,.project-card{background:#fff;border:1px solid var(--border);padding:24px;border-radius:12px;transition:.25s}
+.skill-card:hover,.service-card:hover,.project-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d8c27e}
+.skill-card h3,.service-card h3,.project-card h3{color:var(--navy);font-size:17px;margin-bottom:12px}
+.skill-card .tags{margin-top:0}
+.service-card{text-align:center}
+.service-card i{width:54px;height:54px;border-radius:50%;background:#f6efd7;color:var(--goldink);display:grid;place-items:center;margin:0 auto 14px;font-style:normal}
+.service-card p,.project-card p{color:var(--muted);font-size:14.5px}
+.service-card .where{display:block;margin-top:10px;font-size:13px;font-weight:700;color:var(--goldink)}
+
+.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-number{color:var(--goldink);font-weight:800;font-size:13px;letter-spacing:.08em}
+.project-card h3{margin:10px 0}
+.featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:30px;border-top:4px solid var(--gold)}
+.kres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.kres div{background:var(--light);border-radius:8px;padding:12px 14px}
+.kres strong{display:block;font:800 22px 'Manrope',sans-serif;color:var(--navy);white-space:nowrap}
+.kres span{font-size:13.5px;color:var(--muted)}
+.three{display:grid;gap:10px;margin-top:6px}
+.three div{border-left:3px solid var(--gold);padding:4px 0 4px 12px}
+.three b{color:var(--navy)}
+.three p{margin:0}
+.shot img{border-radius:10px;border:1px solid var(--border)}
+.shot figcaption{color:var(--muted);font-size:14px;margin-top:6px}
 .shot{margin:0}
-.thumbs{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.thumbs button{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #344052;background:transparent;color:#eef2f7;font-weight:600;cursor:pointer;font-size:14px}
-.thumbs button[aria-pressed=true]{border-color:#ff8a45;color:#ffb07f}
-.flow{display:grid;gap:10px}
-.flow div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;border:1px solid #2b3545;border-radius:12px;padding:12px 14px}
-.flow i{width:40px;height:40px;border-radius:50%;background:var(--c);display:grid;place-items:center;font-style:normal;font-weight:800;color:#fff;font-size:14px}
-.flow p{margin:2px 0 0;color:#cfd6e0;font-size:15px}
-.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.card{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--bg)}
-.card p{color:var(--mute);margin:6px 0 0;font-size:15.5px}
-.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:22px}
-.skills h3{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.skills h3::before{content:"";width:14px;height:14px;border-radius:50%;border:4px solid var(--c)}
-.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
-.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0}
-.contact dt{color:#a4afbd}
-.contact dd{margin:0;overflow-wrap:anywhere;font-weight:600}
-.copy{margin-left:8px;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid #344052;background:transparent;color:#eef2f7;cursor:pointer;font-size:13.5px}
-footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:960px){.top,.sec-head,.pane,.contact,.detail{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.sim .plot{border-right:0;border-bottom:1px solid var(--line)}.sim .side{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.gloss,.skills,.edu,.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){nav a.opt{display:none}.out{grid-template-columns:repeat(2,minmax(0,1fr))}.gloss,.skills,.edu,.grid3,.res{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.route::before{display:none}.station i{width:52px;height:52px;border-width:6px}.fig{min-height:250px}}
-.mono{width:64px;height:64px;border-radius:50%;background:var(--cobalt);color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px;flex:none;box-shadow:inset 0 0 0 4px color-mix(in srgb,#fff 25%,var(--cobalt)),0 0 0 4px var(--orange)}
-.mono.sm{width:30px;height:30px;font-size:12px;box-shadow:0 0 0 2px var(--orange)}
-nav b::before{display:none}
-.hello{display:flex;align-items:center;gap:18px}
-.hi{margin:0;font-size:18px;font-weight:600;color:var(--orangeink)}
-.roles{font-size:clamp(17px,1.7vw,21px);font-weight:700;margin:14px 0 0}
-.status{display:flex;align-items:center;gap:10px;color:var(--mute);font-weight:500;margin-top:14px}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 25%,transparent)}
-.about{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.atile{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:0 0 14px 14px;padding:16px 18px}
-.atile p{color:var(--mute);font-size:15.5px;margin:6px 0 0}
-.edu-list{display:grid;gap:14px}
-.edu-item{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
-.edu-item .yr{font-weight:800;color:var(--cobalt);white-space:nowrap}
-.edu-item h3{font-size:21px}
-.edu-item p{margin:6px 0 0}
-.tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-.toolc{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
-.toolc i{width:52px;height:52px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px}
-.toolc p{color:var(--mute);font-size:15px;margin:4px 0 0}
-.langs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.langs div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.langs b{display:block}
-.langs span{color:var(--mute);font-size:14.5px}
-.langs i{display:block;height:6px;border-radius:3px;margin-top:10px;background:linear-gradient(90deg,var(--cobalt) var(--w),var(--line) var(--w))}
-@media(max-width:960px){.about,.langs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.about,.langs{grid-template-columns:minmax(0,1fr)}.edu-item{grid-template-columns:minmax(0,1fr);gap:6px}.hello .mono{width:52px;height:52px;font-size:18px}#skills .skills{grid-template-columns:minmax(0,1fr)!important}}
-.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--bg);box-shadow:0 0 0 4px var(--orange)}
-.navphoto{width:30px;height:30px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--orange)}
-.why{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:26px;border-top:3px solid var(--ink)}
-.why div{padding:14px 16px 4px 0}
-.why strong{display:block;font-size:clamp(20px,2.2vw,26px);font-weight:800;letter-spacing:-.01em}
-.why span{color:var(--mute);font-size:14.5px}
-.week{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;counter-reset:w}
-.week li{position:relative;padding:58px 16px 0 0;counter-increment:w}
-.week li::before{content:counter(w);position:absolute;top:0;left:0;width:42px;height:42px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;z-index:1}
-.week li::after{content:"";position:absolute;top:18px;left:42px;right:0;height:6px;background:var(--line)}
-.week li:last-child::after{display:none}
-.week b{font-size:18px;display:block;margin-bottom:4px}
-.week p{color:var(--mute);font-size:15.5px;margin:0}
-.skillrows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.srow{border:1px solid var(--line);border-left:5px solid var(--c);border-radius:0 14px 14px 0;padding:16px 18px}
-.srow p{color:var(--mute);margin:6px 0 8px;font-size:15.5px}
-.srow span{font-size:13.5px;font-weight:700;color:var(--cobalt)}
-.where{display:block;font-size:13.5px;font-weight:700;color:var(--cobalt);margin-top:6px}
-@media(max-width:960px){.why{grid-template-columns:repeat(2,minmax(0,1fr))}.week{grid-template-columns:minmax(0,1fr);gap:14px}.week li{padding:0 0 0 58px;min-height:42px}.week li::after{display:none}.skillrows{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.photo{width:92px;height:92px}.why{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:no-preference){.station i{transition:transform .2s,background .2s}.stockline{transition:d .35s}}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumbs button{min-height:40px;padding:0 12px;border-radius:7px;border:1px solid var(--border);background:#fff;color:var(--navy);font-weight:600;cursor:pointer;font-size:14px}
+.thumbs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.link{display:inline-flex;align-items:center;gap:6px;color:var(--goldink);font-weight:700;margin-top:14px}
+.link:hover{color:var(--navy)}
+
+.languages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:620px;margin:auto}
+.language-card{padding:22px;border-radius:12px;background:var(--light);text-align:center}
+.language-card h3{color:var(--navy);margin-bottom:2px}
+.language-card p{color:var(--muted)}
+
+.contact-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px}
+.contact-info{background:var(--navy);color:#fff;padding:30px;border-radius:14px}
+.contact-info h3{margin-bottom:8px}
+.contact-info>p{color:#c2cedc}
+.contact-item{display:flex;gap:14px;margin:22px 0 0;align-items:flex-start}
+.contact-item .ico{color:var(--gold);margin-top:4px}
+.contact-item small{display:block;color:#c2cedc}
+.contact-item a,.contact-item div>span{overflow-wrap:anywhere;font-weight:600}
+.contact-form{padding:28px;border:1px solid var(--border);border-radius:14px}
+.contact-form h3{color:var(--navy);margin-bottom:18px}
+.form-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.contact-form label{font-size:14px;font-weight:700;color:var(--navy)}
+.contact-form input,.contact-form textarea{width:100%;padding:12px;border:1px solid #2a4468;border-radius:7px;margin:6px 0 14px;font-size:16px;color:#fff;background:var(--navy);caret-color:var(--gold)}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#9fb0c6}
+.contact-form input:-webkit-autofill{-webkit-text-fill-color:#fff;-webkit-box-shadow:0 0 0 40px var(--navy) inset}
+.contact-form textarea{height:130px;resize:vertical}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid #e7d18b;border-color:var(--gold)}
+.hint{font-size:13.5px;color:var(--muted);margin-top:12px}
+.err{color:var(--red);font-size:13.5px;margin:-8px 0 10px;min-height:0}
+
+footer{background:#07172a;color:#c1ccd9;padding:30px 0;text-align:center;font-size:14px}
+footer img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);margin:0 auto 8px}
+footer strong{color:var(--gold)}
+.socials{display:flex;justify-content:center;gap:22px;margin:12px 0}
+.socials a{color:#fff;font-weight:600}
+.socials a:hover{color:var(--gold)}
+
+@media(max-width:900px){
+ .nav-links{display:none;position:absolute;top:72px;left:0;width:100%;background:#fff;padding:12px 20px 20px;flex-direction:column;align-items:flex-start;gap:4px;box-shadow:var(--shadow)}
+ .nav-links.open{display:flex}
+ .menu-btn{display:grid;place-items:center}
+ .hero-grid,.about-grid,.contact-grid,.featured,.sim{grid-template-columns:minmax(0,1fr)}
+ .hero-content{text-align:center}
+ .hero p.intro{margin-left:auto;margin-right:auto}
+ .hero-actions,.hero-meta{justify-content:center}
+ .hero-photo{order:-1}
+ .profile-frame{width:220px}
+ .sim .side{border-left:0;border-top:1px solid var(--border);grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+ .focus,.languages{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .skills-grid,.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ section{padding:62px 0}
+ .hero{padding:56px 0}
+ .skills-grid,.services-grid,.projects-grid,.form-row,.focus,.kres{grid-template-columns:minmax(0,1fr)}
+ .out{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fig{min-height:250px}
+ .timeline-item{padding-left:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+html[lang=de] .en,html[lang=en] .de{display:none!important}
+.hero-stats{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(212,175,55,.3)}
+.hero-stats>div{display:flex;flex-direction:column;align-items:flex-start}
+.hero-stats strong{color:var(--gold);font:800 clamp(24px,2.6vw,30px)/1.15 'Manrope',sans-serif;white-space:nowrap}
+.hero-stats div>span{color:#c3d0df;font-size:14.5px}
+@media(max-width:900px){.hero-stats{justify-content:center;text-align:center}.hero-stats>div{align-items:center}}
+footer{padding:44px 0 34px}
+.f-id{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+.f-id img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);margin:0}
+.f-id strong{color:var(--gold);font:800 clamp(22px,2.6vw,28px) 'Manrope',sans-serif}
+.f-icons{display:flex;justify-content:center;gap:26px;margin:24px 0 20px}
+.f-icons a{color:var(--gold);display:grid;place-items:center;width:44px;height:44px}
+.f-icons a:hover{color:#f1d77a}
+.f-icons .ico{width:28px;height:28px}
+footer p{margin:4px 0;color:#c9d4e2;font-size:15.5px}
+footer p b{color:var(--gold)}
+.beyond{background:var(--navy);color:#fff;text-align:center;padding:70px 0}
+.beyond h2{font-size:clamp(28px,3.6vw,36px);margin-bottom:12px}
+.beyond p{color:#c9d4e2;max-width:720px;margin:0 auto 26px}
+.chips2{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.chips2>span{border:1px solid rgba(212,175,55,.55);color:#f3dc8a;border-radius:999px;padding:9px 20px;font-weight:600}
+.beyond blockquote{margin:30px 0 0;color:var(--gold);font:700 clamp(19px,2.2vw,23px) 'Manrope',sans-serif}
+.about-text h3{color:var(--navy);font-size:clamp(24px,2.6vw,30px);margin-bottom:14px}
+.about-text p{color:var(--muted);font-size:17px;margin-bottom:16px}
+.about-focus{background:var(--light);border-left:5px solid var(--gold);border-radius:14px;padding:30px}
+.about-focus h3{color:var(--navy);font-size:21px;margin-bottom:8px}
+.about-focus>p{color:var(--muted);margin-bottom:20px}
+.ftiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ftiles div{background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px 18px}
+.ftiles b{display:block;color:var(--navy);font-family:'Manrope',sans-serif;margin-bottom:2px}
+.ftiles span{color:var(--muted);font-size:14.5px}
+.ftiles b span{color:inherit;font-size:inherit}
+@media(max-width:560px){.ftiles{grid-template-columns:minmax(0,1fr)}}
+.subj{margin:14px 0 0;font-size:14px;color:var(--navy)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.lang{display:flex;border:1px solid var(--border);border-radius:999px;padding:3px;background:#fff}
+.lang button{min-width:42px;min-height:34px;border:0;border-radius:999px;background:transparent;color:var(--navy);font-weight:800;font-size:13px;cursor:pointer;letter-spacing:.04em}
+.lang button[aria-pressed=true]{background:var(--navy);color:var(--gold)}
+.lang button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.plinks{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:16px}
+.plinks .link{margin-top:0}
+.section-heading b{font-weight:700}
+@media(min-width:901px){.nav-inner{gap:24px}.nav-links{margin-left:auto}}
+@media(max-width:1080px) and (min-width:901px){.nav-links{gap:14px}.nav-links a{font-size:13px}}
 </style>
 </head>
 <body>
-<nav aria-label="Main"><div class="wrap"><b><img class="navphoto" src="img/photo_sm.jpg" alt="" width="30" height="30">Prathamesh Dharmadhikari</b><a href="#about">About</a><a class="opt" href="#week">How I work</a><a href="#experience">Experience</a><a href="#project">Projects</a><a class="opt" href="#education">Education</a><a class="opt" href="#tools">Tools</a><a href="#contact">Contact</a></div></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 10"/></symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+ <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V16M8 7.5v.01M12 16v-3.2a2.3 2.3 0 0 1 4.6 0V16M12 10.5V16"/></symbol>
+ <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l5.5 3.5-5.5 3.5z"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></symbol>
+ <symbol id="i-plan" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 4v16"/></symbol>
+ <symbol id="i-box" viewBox="0 0 24 24"><path d="M3.5 7.5L12 3l8.5 4.5v9L12 21l-8.5-4.5z"/><path d="M3.5 7.5L12 12l8.5-4.5M12 12v9"/></symbol>
+ <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></symbol>
+ <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.3.2 4 1.7 4.5 4.5"/></symbol>
+ <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></symbol>
+ <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.3a11 11 0 0 0 6.2 6.2l1.3-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
 
-<header class="band" id="home"><div class="wrap">
-  <div class="top">
-    <div>
-      <div class="hello"><img class="photo" src="img/photo.jpg" alt="Portrait of Prathamesh Dharmadhikari" width="132" height="132"><div><p class="hi">Hi, I'm</p><h1>Prathamesh Dharmadhikari</h1></div></div>
-      <p class="roles">Supply Planner · Material Planning · Inventory &amp; Replenishment</p>
-      <p class="lead">I turn demand into supply plans the business can rely on: the right buffers in SAP, purchase orders that arrive on time, and as little money as possible tied up in stock.</p>
-      <p class="status"><span class="dot"></span>Based in Esslingen, Germany · Open to supply planning roles across Europe</p>
-      <div class="btns">
-        <a class="btn main" href="cv/Prathamesh_Dharmadhikari_CV.pdf" download>Download CV</a>
-        <a class="btn" href="#contact">Contact me</a>
-        <a class="btn" href="https://www.linkedin.com/in/prathamdharmadhikari29">LinkedIn</a>
-      </div>
+<nav aria-label="Main"><div class="container nav-inner">
+  <a class="logo" href="#home"><img src="img/photo_sm.jpg" alt="" width="42" height="42">Prathamesh <span>D.</span></a>
+  <div class="nav-links" id="links">
+    <a href="#home"><span class="en">Home</span><span class="de">Start</span></a>
+    <a href="#about"><span class="en">About</span><span class="de">Über mich</span></a>
+    <a href="#education"><span class="en">Education</span><span class="de">Ausbildung</span></a>
+    <a href="#experience"><span class="en">Experience</span><span class="de">Erfahrung</span></a>
+    <a href="#skills"><span class="en">Skills</span><span class="de">Kompetenzen</span></a>
+    <a href="#projects"><span class="en">Projects</span><span class="de">Projekte</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="de">Kontakt</span></a>
+  </div>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Language / Sprache">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="de" aria-pressed="false">DE</button>
     </div>
-    <div class="kpis" id="kpis">
-      <button class="kpi" type="button" aria-pressed="true" data-k="0"><strong>800+</strong><span>production components planned via MRP</span><em>What this means</em></button>
-      <button class="kpi" type="button" aria-pressed="false" data-k="1"><strong>3,000+</strong><span>SKUs supplied across the DACH region</span><em>What this means</em></button>
-      <button class="kpi" type="button" aria-pressed="false" data-k="2"><strong>4.5 → 6.0</strong><span>inventory turnover</span><em>What this means</em></button>
-      <button class="kpi" type="button" aria-pressed="false" data-k="3"><strong>91% → 97%</strong><span>inventory accuracy</span><em>What this means</em></button>
-      <div class="story" id="story" aria-live="polite"></div>
+    <button class="menu-btn" type="button" id="menu" aria-label="Menu" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+  </div>
+</div></nav>
+
+<header class="hero" id="home"><div class="container hero-grid">
+  <div class="hero-content">
+    <div class="hero-label"><span class="en">Welcome to my professional portfolio</span><span class="de">Willkommen in meinem beruflichen Portfolio</span></div>
+    <h1><span class="en">Hi, I'm</span><span class="de">Hallo, ich bin</span> <span class="gold">Prathamesh Dharmadhikari</span></h1>
+    <h2 class="role">Supply Planner | Material Planner | Inventory &amp; Replenishment Planner</h2>
+    <p class="intro"><span class="en">I am a supply planner with 3+ years of experience in material planning, inventory optimization and supplier delivery management, using SAP, Excel and Power BI. I make sure materials and products are available when they are needed, without tying up unnecessary capital in stock.</span><span class="de">Ich bin Supply Planner mit über 3 Jahren Erfahrung in Materialplanung, Bestandsoptimierung und Liefertermin-Management, mit SAP, Excel und Power BI. Ich sorge dafür, dass Material und Ware verfügbar sind, wenn sie gebraucht werden, ohne unnötig Kapital im Bestand zu binden.</span></p>
+    <div class="hero-actions">
+      <a class="btn btn-gold" href="cv/Prathamesh_Dharmadhikari_CV.pdf" download><svg class="ico"><use href="#i-down"/></svg><span class="en">Download CV</span><span class="de">Lebenslauf herunterladen</span></a>
+      <a class="btn btn-outline" href="#contact"><span class="en">Contact me</span><span class="de">Kontakt aufnehmen</span></a>
     </div>
+    <div class="hero-meta">
+      <div><svg class="ico"><use href="#i-pin"/></svg><span class="en">Esslingen, Germany</span><span class="de">Esslingen, Deutschland</span></div>
+      <div><svg class="ico"><use href="#i-check"/></svg><span class="en">Open to full-time opportunities</span><span class="de">Offen für Vollzeitstellen</span></div>
+      <div><svg class="ico"><use href="#i-globe"/></svg><span class="en">Willing to relocate</span><span class="de">Umzugsbereit</span></div>
+    
+  </div>
+    <div class="hero-stats">
+      <div><strong>&gt;98%</strong><span class="en">product availability</span><span class="de">Warenverfügbarkeit</span></div>
+      <div><strong><span class="en">4.5 → 6.0</span><span class="de">4,5 → 6,0</span></strong><span class="en">inventory turnover</span><span class="de">Lagerumschlag</span></div>
+      <div><strong><span class="en">91% → 97%</span><span class="de">91 % → 97 %</span></strong><span class="en">inventory accuracy</span><span class="de">Bestandsgenauigkeit</span></div>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="profile-frame"><img src="img/photo.jpg" alt="Prathamesh Dharmadhikari" width="300" height="300"></div>
   </div>
 </div></header>
 
-<section class="band" id="about" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-head"><h2>What I bring to a supply planning team</h2><p class="mute">Supply planning experience across different industries and supply chains, in India and in Germany.</p></div>
-  <div class="about">
-    <div class="atile" style="--c:var(--cobalt)"><h3>Plans the business can trust</h3><p>MRP-based supply planning from forecasts, plans and customer orders, with shortages found before customers or operations feel them.</p></div>
-    <div class="atile" style="--c:var(--orange)"><h3>Stock that earns its place</h3><p>Safety stocks, reorder points and lot sizes set per part, so availability stays high without excess, slow-moving or obsolete stock.</p></div>
-    <div class="atile" style="--c:var(--green)"><h3>Suppliers who deliver</h3><p>Purchase orders followed up until the goods arrive: confirmations, delivery dates, expediting and supplier performance (OTIF).</p></div>
-    <div class="atile" style="--c:var(--amber)"><h3>Numbers that lead to action</h3><p>KPI reports in Excel and Power BI that show where to act: coverage, service level, backorders and slow movers.</p></div>
-  </div>
-  <div class="why">
-    <div><strong>2 countries</strong><span>planning experience in India and Germany</span></div>
-    <div><strong>4 companies</strong><span>from industrial components and home appliances to fashion and food retail</span></div>
-    <div><strong>SAP R/3 &amp; S/4HANA</strong><span>MM, SD and PP in daily planning work</span></div>
-    <div><strong>4 languages</strong><span>English C1, German B2, Hindi and Marathi</span></div>
-  </div>
-</div></section>
-
-<section class="band" id="week"><div class="wrap">
-  <div class="sec-head"><h2>How I work: a planning week</h2><p class="mute">The routine behind high availability. These are the tasks I have done in my roles, in the order a planning week usually runs.</p></div>
-  <ol class="week">
-    <li style="--c:var(--cobalt)"><b>Check what changed</b><p>Review new demand, production plan changes and MRP exception messages. Which parts are now short, late or in excess?</p></li>
-    <li style="--c:var(--red)"><b>Solve shortages first</b><p>Prioritise parts below safety stock or with low coverage: order, expedite, or move stock between locations.</p></li>
-    <li style="--c:var(--orange)"><b>Work the open orders</b><p>Follow up purchase orders with suppliers: confirmations, quantities and delivery dates. Escalate what puts production at risk.</p></li>
-    <li style="--c:var(--amber)"><b>Align in S&amp;OE</b><p>Bring supply risks and corrective actions to the weekly meeting with demand planning, production and logistics.</p></li>
-    <li style="--c:var(--green)"><b>Improve the parameters</b><p>Review safety stocks, reorder points, lot sizes and master data, and report KPIs so the next week has fewer exceptions.</p></li>
-  </ol>
-</div></section>
-
-<section class="band" id="try" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-head"><h2>The core trade-off, as a model</h2><p class="mute">Every planning decision balances availability against stock, whatever the product. This small model of one part over a year shows how service level, demand swings and lead time change that balance.</p></div>
-  <div class="sim" style="margin-top:0">
-    <div class="plot">
-      <h3>Try it: plan one spare part for a year</h3>
-      <p class="mute" style="margin:0;font-size:15px">Move the controls. The blue line is the stock; when it hits zero, production waits for the part.</p>
-      <div class="fig" id="simfig"><svg role="img" aria-label="Simulated stock of one part over 52 weeks"></svg></div>
-      <p class="verdict" id="verdict" aria-live="polite"></p>
-      <div class="out">
-        <div style="--c:var(--orange)"><strong id="o-ss">–</strong><span>safety stock (units)</span></div>
-        <div style="--c:var(--cobalt)"><strong id="o-val">–</strong><span>average stock value</span></div>
-        <div style="--c:var(--red)"><strong id="o-so">–</strong><span>weeks with a stock-out</span></div>
-        <div style="--c:var(--green)"><strong id="o-sv">–</strong><span>weeks fully supplied</span></div>
+<section id="about"><div class="container">
+  <div class="section-heading"><span><b class="en">About me</b><b class="de">Über mich</b></span>
+    <h2><span class="en">Who I am</span><span class="de">Wer ich bin</span></h2></div>
+  <div class="about-grid">
+    <div class="about-text">
+      <h3><span class="en">Reliable supply, lean inventory</span><span class="de">Sichere Versorgung, schlanke Bestände</span></h3>
+      <div class="en">
+        <p>I am a supply planner with a background in mechanical engineering and operational excellence. I build and maintain supply plans in SAP based on demand forecasts, production plans and customer orders, and keep inventory at the level that secures service without tying up unnecessary capital.</p>
+        <p>My work covers MRP-based material planning, optimization of safety stocks, reorder points and lot sizes, purchase order management with suppliers and early escalation of supply risks. In S&amp;OP and S&amp;OE reviews, I align supply with demand planning, production, procurement and logistics and agree on corrective actions.</p>
+        <p>I track service level, OTIF, inventory turnover, coverage and backorders, analyze root causes and improve planning parameters, master data and processes. I am currently looking for a full-time role where I can contribute from day one.</p>
+      </div>
+      <div class="de">
+        <p>Ich bin Supply Planner mit Hintergrund in Maschinenbau und Operational Excellence. Ich erstelle und pflege Versorgungspläne in SAP auf Basis von Bedarfsprognosen, Produktionsplänen und Kundenaufträgen und halte den Bestand auf einem Niveau, das den Service sichert, ohne unnötig Kapital zu binden.</p>
+        <p>Meine Arbeit umfasst MRP-basierte Materialplanung, die Optimierung von Sicherheitsbeständen, Meldebeständen und Losgrößen, das Bestellmanagement mit Lieferanten und die frühzeitige Eskalation von Versorgungsrisiken. In S&amp;OP- und S&amp;OE-Runden stimme ich die Versorgung mit Bedarfsplanung, Produktion, Einkauf und Logistik ab und vereinbare Gegenmaßnahmen.</p>
+        <p>Ich verfolge Servicegrad, OTIF, Lagerumschlag, Reichweite und Rückstände, analysiere Ursachen und verbessere Planungsparameter, Stammdaten und Prozesse. Derzeit suche ich eine Vollzeitstelle, in der ich vom ersten Tag an beitragen kann.</p>
       </div>
     </div>
-    <div class="side">
-      <div class="ctl"><label for="sl">Service level target <output id="slv">95%</output></label>
-        <input id="sl" type="range" min="80" max="99.5" step="0.5" value="95">
-        <small>How often should demand be fully covered? Higher means fewer stock-outs but more stock.</small></div>
-      <div class="ctl"><label>How much demand swings</label>
-        <div class="seg" id="var" role="group" aria-label="Demand variability">
-          <button type="button" data-v="0.2" aria-pressed="false">Stable</button><button type="button" data-v="0.5" aria-pressed="true">Medium</button><button type="button" data-v="0.9" aria-pressed="false">Wild</button></div>
-        <small>Stable parts are easy. Parts with wild demand need much more safety stock.</small></div>
-      <div class="ctl"><label for="lt">Supplier lead time <output id="ltv">3 weeks</output></label>
-        <input id="lt" type="range" min="1" max="8" step="1" value="3">
-        <small>Longer lead time means a longer risky wait after each order.</small></div>
-      <button class="btn" type="button" id="reset" style="justify-self:start">Reset</button>
-    </div>
-  </div>
-</div></section>
-
-<section class="band" id="experience" style="border-top:1px solid var(--line)"><div class="wrap">
-  <div class="sec-head"><h2>Experience</h2><p class="mute">Four roles, from production planning in India to supply planning in German manufacturing and retail. Click a station for the challenge, what I did and the result.</p></div>
-  <div class="route" role="tablist" aria-label="Employers" id="route"></div>
-  <div class="detail" id="detail" role="tabpanel" aria-live="polite"></div>
-</div></section>
-
-<section class="band dark" id="project"><div class="wrap">
-  <h2>Featured project: AI Inventory Copilot</h2>
-  <p class="mute" style="max-width:760px;margin-top:10px">One planning question, "are we holding the right stock for 300 spare parts?", answered in three tools that all give the same numbers. Synthetic data, no company data.</p>
-  <div class="tabs" role="tablist" aria-label="Project parts">
-    <button class="tab" type="button" role="tab" aria-selected="true" data-p="p0">Results</button>
-    <button class="tab" type="button" role="tab" aria-selected="false" data-p="p1">Excel model</button>
-    <button class="tab" type="button" role="tab" aria-selected="false" data-p="p2">Power BI dashboard</button>
-    <button class="tab" type="button" role="tab" aria-selected="false" data-p="p3">Web app with AI</button>
-  </div>
-  <div class="pane" id="p0" role="tabpanel">
-    <div>
-      <div class="res">
-        <div style="--c:var(--green)"><strong>−121K €</strong><span>less average stock</span></div>
-        <div style="--c:var(--cobalt)"><strong>97%</strong><span>demand-weighted service level</span></div>
-        <div style="--c:var(--amber)"><strong>29 parts</strong><span>hidden stock-out risks found</span></div>
-        <div style="--c:var(--orange)"><strong>953K €</strong><span>excess stock identified</span></div>
+    <div class="about-focus">
+      <h3><span class="en">My professional focus</span><span class="de">Mein fachlicher Fokus</span></h3>
+      <p><span class="en">Material availability with lean inventory, from demand signal to goods receipt.</span><span class="de">Materialverfügbarkeit bei schlanken Beständen, vom Bedarf bis zum Wareneingang.</span></p>
+      <div class="ftiles">
+        <div><b><span class="en">Material planning</span><span class="de">Materialplanung</span></b><span class="en">MRP &amp; requirements</span><span class="de">MRP &amp; Bedarfsplanung</span></div>
+        <div><b><span class="en">Supply planning</span><span class="de">Supply-Planung</span></b><span class="en">S&amp;OP / S&amp;OE</span><span class="de">S&amp;OP / S&amp;OE</span></div>
+        <div><b><span class="en">Inventory planning</span><span class="de">Bestandsplanung</span></b><span class="en">Safety stock &amp; lot sizes</span><span class="de">Sicherheitsbestand &amp; Losgrößen</span></div>
+        <div><b><span class="en">Replenishment</span><span class="de">Nachschub</span></b><span class="en">Allocation &amp; stock transfers</span><span class="de">Allokation &amp; Umlagerungen</span></div>
+        <div><b><span class="en">Supplier delivery</span><span class="de">Lieferantensteuerung</span></b><span class="en">Expediting &amp; OTIF</span><span class="de">Expediting &amp; OTIF</span></div>
+        <div><b><span class="en">KPIs &amp; improvement</span><span class="de">KPIs &amp; Verbesserung</span></b><span class="en">Root causes &amp; master data</span><span class="de">Ursachen &amp; Stammdaten</span></div>
       </div>
-      <div class="btns"><a class="btn" style="border-color:#eef2f7;color:#eef2f7" href="https://github.com/Prathamesh-Dharmadhikari/ai-inventory-copilot">See the code and README on GitHub</a></div>
-    </div>
-    <div>
-      <div class="box2"><h3>In plain words</h3><p style="margin:0;color:#cfd6e0">Not every part deserves the same protection. Expensive parts with steady demand need little extra stock; cheap parts with unpredictable demand can get more. Treating parts differently gives better availability with less money tied up in the warehouse.</p></div>
-      <div class="box2"><h3>For planners</h3><ul><li>ABC by annual consumption value, XYZ by coefficient of variation</li><li>Service level per segment, safety stock = z × σ × √lead time</li><li>Reorder point, EOQ, stock status and suggested order quantities</li></ul></div>
-    </div>
-  </div>
-  <div class="pane" id="p1" role="tabpanel" hidden>
-    <div class="flow">
-      <div style="--c:var(--cobalt)"><i>1</i><div><b>Sort the parts</b><p>Which parts are worth the most money (ABC) and which have the most unpredictable demand (XYZ)?</p></div></div>
-      <div style="--c:var(--orange)"><i>2</i><div><b>Set protection per group</b><p>Each of the 9 groups gets its own service level, from 88% to 99%.</p></div></div>
-      <div style="--c:var(--amber)"><i>3</i><div><b>Calculate the buffers</b><p>Safety stock, reorder point and order quantity for all 300 parts.</p></div></div>
-      <div style="--c:var(--red)"><i>4</i><div><b>Check today's stock</b><p>22 parts critical, 74 to reorder now, 14 waiting for late suppliers.</p></div></div>
-    </div>
-    <div><div class="box2"><h3>Why Excel</h3><p style="margin:0;color:#cfd6e0">Every formula is visible, so each number can be traced and checked. This is where the planning logic was built and verified: 41,000+ formulas and zero errors.</p></div></div>
-  </div>
-  <div class="pane" id="p2" role="tabpanel" hidden>
-    <div>
-      <div class="box2" style="margin-top:0"><h3>Three pages, three questions</h3><ul>
-        <li><b>Inventory policy:</b> are we holding the right stock? A slider shows what happens if every part gets the same service level.</li>
-        <li><b>Reorder alerts:</b> what needs action today, sorted with critical parts first.</li>
-        <li><b>Part detail:</b> right-click any part to see why it has this safety stock.</li></ul></div>
-      <div class="box2"><h3>Built with</h3><p style="margin:0;color:#cfd6e0">DAX measures, a what-if parameter, drill-through, conditional formatting and page navigation.</p></div>
-    </div>
-    <div>
-      <figure class="shot"><img id="shotimg" src="img/powerbi_policy.jpg" alt="Power BI page: inventory policy" loading="lazy"><figcaption id="shotcap">Inventory policy: are we holding the right stock?</figcaption></figure>
-      <div class="thumbs" id="thumbs">
-        <button type="button" aria-pressed="true" data-i="0">Inventory policy</button><button type="button" aria-pressed="false" data-i="1">Reorder alerts</button><button type="button" aria-pressed="false" data-i="2">Part detail</button></div>
-    </div>
-  </div>
-  <div class="pane" id="p3" role="tabpanel" hidden>
-    <div class="flow">
-      <div style="--c:var(--red)"><i>1</i><div><b>When will we run out?</b><p>Stock projection week by week, including parts that look fine but run out before their order arrives.</p></div></div>
-      <div style="--c:var(--orange)"><i>2</i><div><b>Where is money tied up?</b><p>Excess and slow-moving stock ranked by value.</p></div></div>
-      <div style="--c:var(--amber)"><i>3</i><div><b>Which suppliers deliver late?</b><p>On-time delivery per supplier against a 95% target.</p></div></div>
-      <div style="--c:var(--cobalt)"><i>4</i><div><b>How good is the forecast?</b><p>Back-test of two forecasting methods, by ABC and XYZ group.</p></div></div>
-    </div>
-    <div>
-      <div class="box2" style="margin-top:0"><h3>Ask the planning assistant</h3><p style="margin:0 0 10px;color:#cfd6e0">Questions in plain English or German. The AI looks up the planning data itself, so every number in its answer can be traced.</p>
-      <ul><li>"Which parts are critical right now, and what should I order?"</li><li>"Why is MP-10024 critical? Show me the calculation."</li><li>"Schreibe eine Mahnung an Supplier 01 für die verspäteten Teile."</li></ul></div>
-      <div class="box2"><h3>Built with</h3><p style="margin:0;color:#cfd6e0">Python (pandas), Streamlit, Google Gemini API with function calling.</p></div>
     </div>
   </div>
 </div></section>
 
-<section class="band" id="more"><div class="wrap">
-  <div class="sec-head"><h2>Further projects</h2><p class="mute">Practical and academic work on planning, inventory and supplier performance.</p></div>
-  <div class="grid3">
-    <!-- To add a project: copy one <div class="card">...</div> line below, paste it under the last one and change the title and text. -->
-    <div class="card"><h3>SAP-driven supply planning dashboard</h3><p>End-to-end supply planning, replenishment and inventory optimization based on SAP data.</p></div>
-    <div class="card"><h3>MRP planning parameter optimization</h3><p>Setting safety time, safety stock, reorder points and lot sizes to balance stock and availability.</p></div>
-    <div class="card"><h3>Procurement KPI dashboard</h3><p>Supplier performance monitoring: on-time delivery, order confirmations and delivery reliability.</p></div>
+<section id="education" class="alt"><div class="container">
+  <div class="section-heading"><span><b class="en">Education</b><b class="de">Ausbildung</b></span><h2><span class="en">Academic background</span><span class="de">Akademischer Werdegang</span></h2><p><span class="en">An engineering foundation, followed by a master's degree in business and operations in Germany.</span><span class="de">Ein technisches Fundament, gefolgt von einem Master in Betriebswirtschaft und Operations in Deutschland.</span></p></div>
+  <div class="timeline">
+    <div class="timeline-item"><div class="timeline-card">
+      <h3>Master's in Business Administration &amp; Engineering (Operational Excellence)</h3>
+      <div class="org">Hof University of Applied Sciences</div>
+      <div class="date">10/2022 – 10/2025</div><div class="location"><span class="en">Hof, Germany</span><span class="de">Hof, Deutschland</span></div>
+      <p class="subj"><b class="en">Key subjects</b><b class="de">Schwerpunkte</b></p>
+      <ul><li>Supply Chain Management</li><li>Production Execution &amp; Logistics</li><li>Production Process Excellence</li><li>Industry 4.0 / Data Management</li></ul>
+    </div></div>
+    <div class="timeline-item"><div class="timeline-card">
+      <h3>Bachelor's in Mechanical Engineering</h3>
+      <div class="org">University of Pune</div>
+      <div class="date">07/2017 – 10/2020</div><div class="location"><span class="en">Pune, India</span><span class="de">Pune, Indien</span></div>
+    </div></div>
   </div>
 </div></section>
 
-<section class="band" id="education" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-head"><h2>Education</h2><p class="mute">Engineering foundation, followed by a business and operations master's degree in Germany.</p></div>
-  <div class="edu-list">
-    <div class="edu-item"><div class="yr">10/2022 – 10/2025</div><div><h3>Master's in Business Administration &amp; Engineering (Operational Excellence)</h3><p class="mute">Hof University of Applied Sciences · Hof, Germany</p><p><b>Master's thesis:</b> Optimizing ultra-fast delivery in q-commerce: the role of micro-warehousing and gig workers in the retail industry</p></div></div>
-    <div class="edu-item"><div class="yr">07/2017 – 10/2020</div><div><h3>Bachelor's in Mechanical Engineering</h3><p class="mute">University of Pune · Pune, India</p></div></div>
+<section id="experience"><div class="container">
+  <div class="section-heading"><span><b class="en">Professional experience</b><b class="de">Berufserfahrung</b></span><h2><span class="en">Where I have planned supply</span><span class="de">Wo ich Versorgung geplant habe</span></h2></div>
+  <div class="timeline" id="jobs"></div>
+</div></section>
+
+<section id="skills"><div class="container">
+  <div class="section-heading"><span><b class="en">Skills &amp; tools</b><b class="de">Kompetenzen &amp; Tools</b></span><h2><span class="en">What I work with</span><span class="de">Womit ich arbeite</span></h2></div>
+  <div class="skills-grid">
+    <div class="skill-card"><h3><span class="en">Supply planning</span><span class="de">Supply-Planung</span></h3><div class="tags">
+      <span class="tag en">MRP</span><span class="tag de">MRP</span>
+      <span class="tag">S&amp;OP / S&amp;OE</span>
+      <span class="tag en">Replenishment &amp; allocation</span><span class="tag de">Nachschub &amp; Allokation</span>
+      <span class="tag en">Shortage management</span><span class="tag de">Engpassmanagement</span>
+      <span class="tag en">Supply risk mitigation</span><span class="tag de">Versorgungsrisiken absichern</span></div></div>
+    <div class="skill-card"><h3><span class="en">Inventory management</span><span class="de">Bestandsmanagement</span></h3><div class="tags">
+      <span class="tag en">Safety stock &amp; reorder points</span><span class="tag de">Sicherheits- &amp; Meldebestand</span>
+      <span class="tag en">Lot sizing (EOQ)</span><span class="tag de">Losgrößen (EOQ)</span>
+      <span class="tag en">ABC/XYZ analysis</span><span class="tag de">ABC/XYZ-Analyse</span>
+      <span class="tag en">Excess &amp; slow-moving stock</span><span class="tag de">Über- &amp; Langsamdreherbestände</span></div></div>
+    <div class="skill-card"><h3><span class="en">Supplier management</span><span class="de">Lieferantenmanagement</span></h3><div class="tags">
+      <span class="tag en">Order confirmations &amp; expediting</span><span class="tag de">Auftragsbestätigungen &amp; Expediting</span>
+      <span class="tag">OTIF</span>
+      <span class="tag en">Procure-to-pay</span><span class="tag de">Procure-to-Pay</span>
+      <span class="tag en">Master data</span><span class="tag de">Stammdaten</span></div></div>
+    <div class="skill-card"><h3><span class="en">Tools</span><span class="de">Tools</span></h3><div class="tags">
+      <span class="tag">SAP S/4HANA &amp; R/3</span><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Python</span></div></div>
   </div>
 </div></section>
 
-<section class="band" id="skills"><div class="wrap">
-  <div class="sec-head"><h2>Skills</h2><p class="mute">What I can take over in a supply planning team from day one, and where I have done it.</p></div>
-  <div class="skillrows">
-    <div class="srow" style="--c:var(--cobalt)"><h3>Material requirements planning</h3><p>Turning production plans and customer orders into purchase requirements with MRP; shortage and exception management.</p><span>Seimitsu · BSH</span></div>
-    <div class="srow" style="--c:var(--orange)"><h3>Inventory and parameter optimization</h3><p>Safety stock, safety time, reorder points and lot sizes per part; reducing excess, slow-moving and obsolete stock.</p><span>Seimitsu · BSH · portfolio project</span></div>
-    <div class="srow" style="--c:var(--green)"><h3>Supplier delivery management</h3><p>Order confirmations, delivery schedules, expediting and supplier performance (OTIF).</p><span>BSH · Seimitsu · Hugo Boss</span></div>
-    <div class="srow" style="--c:var(--amber)"><h3>Replenishment and allocation</h3><p>Distributing stock across locations by demand, and moving it from slow to fast sellers.</p><span>Hugo Boss · EDEKA</span></div>
-    <div class="srow" style="--c:var(--red)"><h3>S&amp;OP / S&amp;OE</h3><p>Presenting supply risks and corrective actions to demand planning, production and logistics.</p><span>BSH</span></div>
-    <div class="srow" style="--c:var(--cobalt)"><h3>Procure-to-pay and master data</h3><p>Purchase orders, goods receipt, invoice verification, blocked invoices; clean material and supplier master data.</p><span>Seimitsu · BSH · Hugo Boss</span></div>
+<section id="expertise"><div class="container">
+  <div class="section-heading"><span><b class="en">How I can contribute</b><b class="de">Mein Beitrag</b></span><h2><span class="en">Professional expertise</span><span class="de">Fachliche Expertise</span></h2><p><span class="en">Areas where I can contribute to material availability and inventory efficiency.</span><span class="de">Bereiche, in denen ich zu Materialverfügbarkeit und Bestandseffizienz beitrage.</span></p></div>
+  <div class="services-grid">
+    <div class="service-card"><i><svg class="ico"><use href="#i-users"/></svg></i><h3><span class="en">Demand &amp; supply planning</span><span class="de">Bedarfs- &amp; Supply-Planung</span></h3><p><span class="en">Turning forecasts and customer orders into supply plans, aligned in S&amp;OP and S&amp;OE.</span><span class="de">Forecasts und Kundenaufträge in Versorgungspläne übersetzen, abgestimmt in S&amp;OP und S&amp;OE.</span></p></div>
+    <div class="service-card"><i><svg class="ico"><use href="#i-plan"/></svg></i><h3><span class="en">Material requirements planning</span><span class="de">Materialbedarfsplanung</span></h3><p><span class="en">MRP-based planning of requirements and early resolution of shortages in SAP.</span><span class="de">MRP-basierte Bedarfsplanung und frühzeitige Lösung von Engpässen in SAP.</span></p></div>
+    <div class="service-card"><i><svg class="ico"><use href="#i-box"/></svg></i><h3><span class="en">Inventory optimization</span><span class="de">Bestandsoptimierung</span></h3><p><span class="en">Safety stocks, reorder points and lot sizes; reducing excess and slow-moving stock.</span><span class="de">Sicherheitsbestände, Meldebestände und Losgrößen; Abbau von Über- und Langsamdreherbeständen.</span></p></div>
+    <div class="service-card"><i><svg class="ico"><use href="#i-truck"/></svg></i><h3><span class="en">Supplier delivery management</span><span class="de">Liefertermin-Management</span></h3><p><span class="en">Order confirmations, expediting of critical orders and OTIF monitoring.</span><span class="de">Auftragsbestätigungen, Beschleunigung kritischer Bestellungen und OTIF-Überwachung.</span></p></div>
+    <div class="service-card"><i><svg class="ico"><use href="#i-swap"/></svg></i><h3><span class="en">Replenishment &amp; allocation</span><span class="de">Nachschub &amp; Allokation</span></h3><p><span class="en">Demand-based distribution of stock and transfers between locations.</span><span class="de">Bedarfsgerechte Bestandsverteilung und Umlagerungen zwischen Standorten.</span></p></div>
+    
+    <div class="service-card"><i><svg class="ico"><use href="#i-chart"/></svg></i><h3><span class="en">KPI reporting &amp; improvement</span><span class="de">KPI-Reporting &amp; Verbesserung</span></h3><p><span class="en">Power BI and Excel reports on service level, coverage and backorders, with root-cause analysis.</span><span class="de">Power-BI- und Excel-Reports zu Servicegrad, Reichweite und Rückständen, mit Ursachenanalyse.</span></p></div>
   </div>
 </div></section>
 
-<section class="band" id="tools" style="background:var(--panel)"><div class="wrap">
-  <div class="sec-head"><h2>Tools</h2><p class="mute">The systems I plan in, what I use them for and where.</p></div>
-  <div class="tools-grid">
-    <div class="toolc" style="--c:var(--cobalt)"><i>SAP</i><div><h3>SAP R/3 and S/4HANA</h3><p>MM, SD, PP. MRP planning, purchase orders, goods receipt, invoice verification, master data and planning parameters.</p><span class="where">Daily at Seimitsu, BSH and Hugo Boss</span></div></div>
-    <div class="toolc" style="--c:var(--green)"><i>XL</i><div><h3>Excel</h3><p>Rolling 12-month material plans, coverage and KPI reports, planning models with 40,000+ formulas.</p><span class="where">Every role</span></div></div>
-    <div class="toolc" style="--c:var(--amber)"><i>BI</i><div><h3>Power BI</h3><p>KPI dashboards with DAX: service level, coverage, slow movers, OTIF; what-if and drill-through.</p><span class="where">Seimitsu · portfolio project</span></div></div>
-    <div class="toolc" style="--c:var(--orange)"><i>Py</i><div><h3>Python and Streamlit</h3><p>Stock projection, excess stock, supplier OTD and forecast accuracy, with an AI assistant.</p><span class="where">Portfolio project</span></div></div>
-    <div class="toolc" style="--c:var(--red)"><i>SQL</i><div><h3>SQL and Tableau</h3><p>Querying and combining planning data; visual reporting.</p><span class="where">Reporting and analysis</span></div></div>
-    <div class="toolc" style="--c:var(--cobalt)"><i>PPT</i><div><h3>PowerPoint</h3><p>Supply risk and corrective action updates for S&amp;OE meetings.</p><span class="where">BSH</span></div></div>
-  </div>
-  <h3 style="margin:34px 0 14px">Languages</h3>
-  <div class="langs">
-    <div><b>English</b><span>C1 · fluent</span><i style="--w:85%"></i></div>
-    <div><b>German</b><span>B2 · upper intermediate</span><i style="--w:65%"></i></div>
-    <div><b>Hindi</b><span>Native</span><i style="--w:100%"></i></div>
-    <div><b>Marathi</b><span>Native</span><i style="--w:100%"></i></div>
+<section id="projects" class="alt"><div class="container">
+  <div class="section-heading"><span><b class="en">Featured projects &amp; work highlights</b><b class="de">Projekte &amp; Highlights</b></span><h2><span class="en">Projects</span><span class="de">Projekte</span></h2><p><span class="en">Practical work on planning, inventory and supplier performance.</span><span class="de">Praxisarbeiten zu Planung, Bestand und Lieferantenleistung.</span></p></div>
+  <div class="projects-grid">
+    <div class="project-card featured">
+      <div>
+        <div class="project-number">PROJECT 01 · <span class="en">FEATURED</span><span class="de">HIGHLIGHT</span></div>
+        <h3 style="font-size:22px"><span class="en">AI Inventory Copilot: spare-parts planning for 300 parts</span><span class="de">AI Inventory Copilot: Ersatzteilplanung für 300 Artikel</span></h3>
+        <p><span class="en">One question, "are we holding the right stock?", answered in three tools that give the same numbers. Synthetic data, no company data.</span><span class="de">Eine Frage, „Halten wir den richtigen Bestand?“, beantwortet in drei Tools mit denselben Zahlen. Synthetische Daten, keine Firmendaten.</span></p>
+        <div class="kres">
+          <div><strong>−121K €</strong><span class="en">average stock with ABC/XYZ service levels</span><span class="de">Durchschnittsbestand mit ABC/XYZ-Servicegraden</span></div>
+          <div><strong>97%</strong><span class="en">demand-weighted service level</span><span class="de">bedarfsgewichteter Servicegrad</span></div>
+          <div><strong>29</strong><span class="en">hidden stock-out risks found</span><span class="de">versteckte Fehlbestandsrisiken gefunden</span></div>
+          <div><strong>953K €</strong><span class="en">excess stock identified</span><span class="de">Überbestand identifiziert</span></div>
+        </div>
+        <div class="three">
+          <div><b><span class="en">Excel model</span><span class="de">Excel-Modell</span></b><p><span class="en">ABC/XYZ segmentation, safety stock, reorder point, EOQ and order proposals.</span><span class="de">ABC/XYZ-Analyse, Sicherheitsbestand, Meldebestand, EOQ und Bestellvorschläge.</span></p></div>
+          <div><b><span class="en">Power BI dashboard</span><span class="de">Power-BI-Dashboard</span></b><p><span class="en">Policy comparison with a what-if slider, reorder alerts and part drill-through.</span><span class="de">Strategievergleich mit What-if-Regler, Bestellwarnungen und Drill-through je Artikel.</span></p></div>
+          <div><b><span class="en">Python web app with AI</span><span class="de">Python-Web-App mit KI</span></b><p><span class="en">Stock-out projection, excess stock, supplier OTD and forecast accuracy, with an assistant answering in English or German.</span><span class="de">Fehlbestandsprognose, Überbestand, Liefertreue und Forecast-Genauigkeit, mit einem Assistenten auf Deutsch oder Englisch.</span></p></div>
+        </div>
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">AI</span></div>
+        <div class="plinks">
+          <a class="btn btn-navy" href="https://ai-inventory-copilot-prathamesh.streamlit.app/"><svg class="ico"><use href="#i-play"/></svg><span class="en">Open the live app</span><span class="de">Live-App öffnen</span></a>
+          <a class="link" href="https://github.com/Prathamesh-Dharmadhikari/ai-inventory-copilot"><svg class="ico"><use href="#i-code"/></svg><span class="en">Code on GitHub</span><span class="de">Code auf GitHub</span></a>
+        </div>
+      </div>
+      <div>
+        <figure class="shot"><img id="shotimg" src="img/powerbi_policy.jpg" alt="Power BI" loading="lazy"><figcaption id="shotcap"></figcaption></figure>
+        <div class="thumbs" id="thumbs"><button type="button" aria-pressed="true" data-i="0"><span class="en">Inventory policy</span><span class="de">Bestandsstrategie</span></button><button type="button" aria-pressed="false" data-i="1"><span class="en">Reorder alerts</span><span class="de">Bestellwarnungen</span></button><button type="button" aria-pressed="false" data-i="2"><span class="en">Part detail</span><span class="de">Artikeldetail</span></button></div>
+      </div>
+    </div>
+    <!-- To add a project: copy one project-card block below, paste it under the last one and change the number, title, text and tags. -->
+    <div class="project-card"><div class="project-number">PROJECT 02</div><h3><span class="en">SAP-driven supply planning dashboard</span><span class="de">SAP-basiertes Supply-Planning-Dashboard</span></h3><p><span class="en">End-to-end view of supply planning, replenishment and inventory based on SAP data.</span><span class="de">Durchgängige Sicht auf Supply-Planung, Nachschub und Bestände auf Basis von SAP-Daten.</span></p><div class="tags"><span class="tag">SAP</span><span class="tag">Power BI</span><span class="tag en">Inventory</span><span class="tag de">Bestand</span></div></div>
+    <div class="project-card"><div class="project-number">PROJECT 03</div><h3><span class="en">MRP planning parameter optimization</span><span class="de">Optimierung von MRP-Planungsparametern</span></h3><p><span class="en">Setting safety time, safety stock, reorder points and lot sizes to balance stock and availability.</span><span class="de">Sicherheitszeit, Sicherheitsbestand, Meldebestand und Losgrößen so festlegen, dass Bestand und Verfügbarkeit im Gleichgewicht sind.</span></p><div class="tags"><span class="tag">MRP</span><span class="tag en">Safety stock</span><span class="tag de">Sicherheitsbestand</span><span class="tag en">Lot sizing</span><span class="tag de">Losgrößen</span></div></div>
   </div>
 </div></section>
 
-<section class="band dark" id="contact"><div class="wrap contact">
-  <div><h2>Looking for a supply planner role in Europe</h2><p class="mute" style="margin-top:12px">Supply, material, inventory or replenishment planning, in any industry. Based in Germany and open to relocation. I'm happy to walk you through my work in a short call.</p>
-  <div class="btns"><a class="btn" style="background:#ff6a13;border-color:#ff6a13;color:#1a0b00" href="https://www.linkedin.com/in/prathamdharmadhikari29">Message me on LinkedIn</a></div></div>
-  <dl>
-    <dt>Email</dt><dd><span id="mail">prathamdharmadhikari99@gmail.com</span><button class="copy" type="button" id="copymail">Copy</button></dd>
-    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/prathamdharmadhikari29">linkedin.com/in/prathamdharmadhikari29</a></dd>
-    <dt>GitHub</dt><dd><a href="https://github.com/Prathamesh-Dharmadhikari">github.com/Prathamesh-Dharmadhikari</a></dd>
-    <dt>Location</dt><dd>Esslingen, Germany · open to relocation in Europe</dd>
-  </dl>
+<section id="languages"><div class="container">
+  <div class="section-heading"><span><b class="en">Languages</b><b class="de">Sprachen</b></span><h2><span class="en">Communication</span><span class="de">Kommunikation</span></h2></div>
+  <div class="languages">
+    <div class="language-card"><h3><span class="en">English</span><span class="de">Englisch</span></h3><p><span class="en">C1 · fluent</span><span class="de">C1 · fließend</span></p></div>
+    <div class="language-card"><h3><span class="en">German</span><span class="de">Deutsch</span></h3><p><span class="en">B2 · upper intermediate</span><span class="de">B2 · gute Kenntnisse</span></p></div>
+  </div>
 </div></section>
-<footer><div class="wrap">Prathamesh Dharmadhikari · Supply Planner · The simulator and project use synthetic data.</div></footer>
+
+<section id="beyond" class="beyond"><div class="container">
+  <h2><span class="en">Beyond work</span><span class="de">Über die Arbeit hinaus</span></h2>
+  <p><span class="en">Living and working in Germany since 2022 has shaped how I work: on time, well prepared and clear in communication.</span><span class="de">Seit 2022 lebe und arbeite ich in Deutschland. Das prägt meine Arbeitsweise: pünktlich, gut vorbereitet und klar in der Kommunikation.</span></p>
+  <div class="chips2">
+    <span><span class="en">Hiking</span><span class="de">Wandern</span></span>
+    <span><span class="en">Cycling</span><span class="de">Radfahren</span></span>
+    <span><span class="en">Football</span><span class="de">Fußball</span></span>
+    <span><span class="en">Learning German</span><span class="de">Deutsch lernen</span></span>
+  </div>
+  <blockquote><span class="en">"Plan carefully. Deliver reliably."</span><span class="de">„Sorgfältig planen. Zuverlässig liefern.“</span></blockquote>
+</div></section>
+
+<section id="contact" class="alt"><div class="container">
+  <div class="section-heading"><span><b class="en">Contact me</b><b class="de">Kontakt</b></span><h2><span class="en">Get in touch</span><span class="de">Kontakt aufnehmen</span></h2><p><span class="en">Open to full-time opportunities in demand and supply planning, inventory management and replenishment planning.</span><span class="de">Offen für Vollzeitstellen in der Bedarfs- und Supply-Planung, im Bestandsmanagement und in der Nachschubplanung.</span></p></div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3><span class="en">Contact details</span><span class="de">Kontaktdaten</span></h3>
+      <p><span class="en">Happy to walk you through my work in a short call.</span><span class="de">Gerne stelle ich Ihnen meine Arbeit in einem kurzen Gespräch vor.</span></p>
+      <div class="contact-item"><svg class="ico"><use href="#i-mail"/></svg><div><small><span class="en">Email</span><span class="de">E-Mail</span></small><span id="mail">prathamdharmadhikari99@gmail.com</span></div></div>
+      <div class="contact-item"><svg class="ico"><use href="#i-phone"/></svg><div><small><span class="en">Mobile</span><span class="de">Mobil</span></small><a href="tel:+4915758262269">+49 157 58262269</a></div></div>
+      <div class="contact-item"><svg class="ico"><use href="#i-in"/></svg><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/prathamdharmadhikari29">linkedin.com/in/prathamdharmadhikari29</a></div></div>
+      <div class="contact-item"><svg class="ico"><use href="#i-code"/></svg><div><small>GitHub</small><a href="https://github.com/Prathamesh-Dharmadhikari">github.com/Prathamesh-Dharmadhikari</a></div></div>
+      <div class="contact-item"><svg class="ico"><use href="#i-pin"/></svg><div><small><span class="en">Location</span><span class="de">Standort</span></small><span class="en">Esslingen, Germany</span><span class="de">Esslingen, Deutschland</span></div></div>
+    </div>
+    <form class="contact-form" id="form" novalidate>
+      <h3><span class="en">Send me a message</span><span class="de">Schreiben Sie mir</span></h3>
+      <div class="form-row">
+        <div><label for="f-name">Name</label><input id="f-name" autocomplete="name"></div>
+        <div><label for="f-email"><span class="en">Email</span><span class="de">E-Mail</span></label><input id="f-email" type="email" autocomplete="email"></div>
+      </div>
+      <label for="f-subj"><span class="en">Subject</span><span class="de">Betreff</span></label><input id="f-subj">
+      <label for="f-msg"><span class="en">Message</span><span class="de">Nachricht</span></label><textarea id="f-msg"></textarea>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn btn-navy" type="submit" id="f-btn"><span class="en">Send message</span><span class="de">Nachricht senden</span></button>
+      <p class="hint"><span class="en">Your message goes directly to my inbox.</span><span class="de">Ihre Nachricht geht direkt in mein Postfach.</span></p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="container">
+  <div class="f-id"><img src="img/photo_sm.jpg" alt="" width="64" height="64"><strong>Prathamesh Dharmadhikari</strong></div>
+  <div class="f-icons">
+    <a href="mailto:prathamdharmadhikari99@gmail.com" aria-label="Email"><svg class="ico"><use href="#i-mail"/></svg></a>
+    <a href="https://www.linkedin.com/in/prathamdharmadhikari29" aria-label="LinkedIn"><svg class="ico"><use href="#i-in"/></svg></a>
+    <a href="https://github.com/Prathamesh-Dharmadhikari" aria-label="GitHub"><svg class="ico"><use href="#i-code"/></svg></a>
+  </div>
+  <p>© 2026 <b>Prathamesh Dharmadhikari</b>. <span class="en">All rights reserved.</span><span class="de">Alle Rechte vorbehalten.</span></p>
+  <p><span class="en">Designed with clarity, reliability and purpose.</span><span class="de">Gestaltet mit Klarheit, Zuverlässigkeit und Sinn für das Wesentliche.</span></p>
+</div></footer>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='en';
+try{const saved=localStorage.getItem('pd-lang');if(saved==='de'||saved==='en')L=saved}catch(_){}
 
-const stories=[
- ["Seimitsu Patterns & Dies, Pune","I planned what to buy, how much and when for 800+ components used in production, via MRP based on production plans and customer orders, and kept 95% of material available when production needed it."],
- ["HUGO BOSS, Metzingen","I managed the supply of 3,000+ products to 40+ locations in Germany, Austria and Switzerland, allocating and replenishing stock and moving it from slow- to fast-selling locations, with more than 98% product availability."],
- ["Seimitsu Patterns & Dies, Pune","Turnover shows how often the stock is used up and refilled in a year. Going from 4.5 to 6.0 means the same production ran with about 25% less stock, by reducing excess, slow-moving and obsolete material."],
- ["EDEKA, Filderstadt","Accuracy means the system stock matches what is really in the store. By checking every inbound delivery against goods receipts and invoices and correcting differences in the system, it rose from 91% to 97%."]];
-const showStory=i=>{document.querySelectorAll('.kpi').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.k===i)));$('story').innerHTML=`<b>${esc(stories[i][0])}</b>${esc(stories[i][1])}`};
-document.querySelectorAll('.kpi').forEach(b=>b.addEventListener('click',()=>showStory(+b.dataset.k)));
-showStory(0);
+const T={
+ en:{
+  ch:"Challenge",res:"Result",shots:["Inventory policy: are we holding the right stock?","Reorder alerts: what needs action today?","Part detail: why does this part have this safety stock?"],
+  wk:n=>n+(n===1?' week':' weeks'),swing:{0.2:'stable',0.5:'medium',0.9:'wild'},
+  ok:(s,lt,sl,ss)=>`With ${s} demand and ${lt} weeks lead time, a target of ${sl}% needs ${ss} units of safety stock, and the part never ran out this year.`,
+  bad:(s,lt,sl,ss,o)=>`With ${s} demand and ${lt} weeks lead time, a target of ${sl}% holds ${ss} units of safety stock, and the part still ran out in ${o} of 52 weeks. Raise the service level to see the trade-off.`,
+  ticks:['Start','Week 13','Week 26','Week 39','Week 52'],rop:'Reorder point',ssl:'Safety stock',
+  ferr:'Please enter your name, a valid email and a message.',fok:'Thank you! Your message has been sent. I will get back to you soon.',fsend:'Sending…',ffail:m=>'Sorry, the message could not be sent. Please write directly to '+m+'.',fsub:'Message from your portfolio',
+  jobs:[{role:"Supply Chain Coordinator",org:"EDEKA",when:"10/2025 – today",place:"Filderstadt, Germany",b:["Monitor stock levels of 200+ SKUs and place replenishment orders via MDE.", "Raised inventory accuracy from 91% to 97% through goods receipt and invoice checks.", "Report open orders, inbound deliveries, safety stock, coverage and run-out risks.", "Resolve delayed and incomplete deliveries with suppliers and the logistics partner."]},
+  {role:"Merchandising & Supply Chain Management · Intern",org:"HUGO BOSS AG",when:"02/2025 – 08/2025",place:"Metzingen, Germany",b:["Allocated and replenished 3,000+ SKUs across 40+ locations in the DACH region.", "Maintained more than 98% product availability through weekly replenishment.", "Analyzed sell-through, weeks of cover and stock levels to identify fast and slow movers.", "Coordinated stock transfers from slow- to fast-selling locations.", "Followed up with international suppliers on confirmations, delivery dates and quantities.", "Maintained SAP master data and resolved 150+ IDoc errors per week.", "Supported phase-in/phase-out and seasonal planning."]},
+  {role:"Global Supply Chain Management · Intern → Working Student",org:"BSH Home Appliances GmbH",when:"10/2023 – 01/2025",place:"Munich, Germany",b:["Managed open purchase orders in SAP, securing more than 95% raw material availability.", "Aligned delivery schedules and order confirmations with suppliers every two weeks.", "Built a rolling 12-month material requirements plan in Excel.", "Optimized MRP parameters: safety time, safety stock, reorder points and EOQ.", "Maintained master data for 28 suppliers.", "Presented supply risks and corrective actions in weekly S&OE meetings.", "Reported OTIF, service level, backorders and material coverage."]},
+  {role:"Supply Chain Planner",org:"Seimitsu Patterns & Dies",when:"01/2021 – 09/2022",place:"Pune, India",b:["Planned requirements for 800+ components via MRP with 95% material availability.", "Increased inventory turnover from 4.5 to 6.0 by reducing excess and slow-moving stock.", "Optimized safety stocks, reorder points and lot sizes.", "Tracked 20+ open purchase orders weekly and expedited critical orders.", "Handled goods receipts, invoice verification and blocked invoices in SAP.", "Automated Power BI reports on coverage, service level, slow movers and OTIF."]}]},
+ de:{
+  ch:"Herausforderung",res:"Ergebnis",shots:["Bestandsstrategie: Halten wir den richtigen Bestand?","Bestellwarnungen: Was ist heute zu tun?","Artikeldetail: Warum hat dieser Artikel diesen Sicherheitsbestand?"],
+  wk:n=>n+(n===1?' Woche':' Wochen'),swing:{0.2:'stabilem',0.5:'mittlerem',0.9:'stark schwankendem'},
+  ok:(s,lt,sl,ss)=>`Bei ${s} Bedarf und ${lt} Wochen Lieferzeit braucht ein Ziel von ${sl} % ${ss} Stück Sicherheitsbestand, und der Artikel war das ganze Jahr verfügbar.`,
+  bad:(s,lt,sl,ss,o)=>`Bei ${s} Bedarf und ${lt} Wochen Lieferzeit hält ein Ziel von ${sl} % ${ss} Stück Sicherheitsbestand, trotzdem fehlte der Artikel in ${o} von 52 Wochen. Erhöhen Sie den Servicegrad, um den Zielkonflikt zu sehen.`,
+  ticks:['Start','Woche 13','Woche 26','Woche 39','Woche 52'],rop:'Meldebestand',ssl:'Sicherheitsbestand',
+  ferr:'Bitte geben Sie Ihren Namen, eine gültige E-Mail und eine Nachricht ein.',fok:'Vielen Dank! Ihre Nachricht wurde gesendet. Ich melde mich in Kürze.',fsend:'Wird gesendet…',ffail:m=>'Die Nachricht konnte leider nicht gesendet werden. Bitte schreiben Sie direkt an '+m+'.',fsub:'Nachricht über Ihr Portfolio',
+  jobs:[{role:"Supply Chain Coordinator",org:"EDEKA",when:"10/2025 – heute",place:"Filderstadt, Deutschland",b:["Überwachung der Bestände von über 200 Artikeln und Nachschubbestellung per MDE.", "Steigerung der Bestandsgenauigkeit von 91 % auf 97 % durch Wareneingangs- und Rechnungsprüfung.", "Reporting zu offenen Bestellungen, Anlieferungen, Sicherheitsbestand, Reichweite und Fehlbestandsrisiken.", "Klärung verspäteter und unvollständiger Lieferungen mit Lieferanten und dem Logistikpartner."]},
+  {role:"Merchandising & Supply Chain Management · Praktikant",org:"HUGO BOSS AG",when:"02/2025 – 08/2025",place:"Metzingen, Deutschland",b:["Allokation und Nachschub für über 3.000 Artikel an über 40 Standorte in der DACH-Region.", "Sicherstellung von über 98 % Warenverfügbarkeit durch wöchentlichen Nachschub.", "Analyse von Abverkauf, Reichweite und Beständen zur Identifikation von Schnell- und Langsamdrehern.", "Koordination von Umlagerungen von langsam zu schnell drehenden Standorten.", "Nachverfolgung von Auftragsbestätigungen, Lieferterminen und Mengen mit internationalen Lieferanten.", "Pflege von SAP-Stammdaten und Lösung von über 150 IDoc-Fehlern pro Woche.", "Unterstützung von Phase-in/Phase-out und Saisonplanung."]},
+  {role:"Global Supply Chain Management · Praktikant → Werkstudent",org:"BSH Hausgeräte GmbH",when:"10/2023 – 01/2025",place:"München, Deutschland",b:["Steuerung offener Bestellungen in SAP mit über 95 % Rohmaterialverfügbarkeit.", "Zweiwöchentliche Abstimmung von Lieferplänen und Auftragsbestätigungen mit Lieferanten.", "Aufbau einer rollierenden 12-Monats-Materialbedarfsplanung in Excel.", "Optimierung von MRP-Parametern: Sicherheitszeit, Sicherheitsbestand, Meldebestand und EOQ.", "Pflege der Stammdaten von 28 Lieferanten.", "Präsentation von Versorgungsrisiken und Gegenmaßnahmen im wöchentlichen S&OE-Meeting.", "Reporting zu OTIF, Servicegrad, Rückständen und Materialreichweite."]},
+  {role:"Supply Chain Planner",org:"Seimitsu Patterns & Dies",when:"01/2021 – 09/2022",place:"Pune, Indien",b:["Bedarfsplanung für über 800 Komponenten per MRP mit 95 % Materialverfügbarkeit.", "Steigerung des Lagerumschlags von 4,5 auf 6,0 durch Abbau von Über- und Langsamdreherbeständen.", "Optimierung von Sicherheitsbeständen, Meldebeständen und Losgrößen.", "Wöchentliche Verfolgung von über 20 offenen Bestellungen und Beschleunigung kritischer Aufträge.", "Wareneingänge, Rechnungsprüfung und Klärung gesperrter Rechnungen in SAP.", "Automatisierte Power-BI-Reports zu Reichweite, Servicegrad, Langsamdrehern und OTIF."]}]}
+};
 
-const jobs=[
- {k:"EDEKA",n:"EDEKA",full:"EDEKA",when:"10/2025 – today",place:"Filderstadt, Germany",role:"Supply Chain Coordinator (part time)",ch:"In retail, an empty shelf is a lost sale, and stock that only exists in the system hides real shortages.",b:["Order replenishment for 200+ products through the MDE ordering system, based on stock and sales.","Check every inbound delivery against goods receipt and invoice, and correct differences in the system.","Report open orders, incoming deliveries, safety stock and coverage, so run-outs are visible early."],res:"91% → 97%",resl:"inventory accuracy",t:["MDE ordering","Goods receipt","Inventory control","Excel reporting"]},
- {k:"HB",n:"HUGO BOSS",full:"HUGO BOSS AG",when:"02/2025 – 08/2025",place:"Metzingen, Germany",role:"Merchandise & Supply Chain Management – Intern",ch:"3,000+ products and 40+ locations in the DACH region: the right article had to be in the right place, while stock elsewhere sat unsold.",b:["Allocated and replenished stock across the DACH region based on demand, inventory and store profiles.","Moved stock from slow- to fast-selling locations instead of buying more.","Followed up international suppliers on dates, quantities and confirmations.","Kept SAP master data and parameters clean, resolving 150+ IDoc errors a week."],res:">98%",resl:"product availability",t:["SAP","Allocation & replenishment","Stock transfers","KPI reporting"]},
- {k:"BSH",n:"BSH",full:"Bosch and Siemens Home Appliances",when:"10/2023 – 01/2025",place:"Munich, Germany",role:"Global Supply Chain Management – Intern → Working Student",ch:"Appliance production depends on raw materials from many suppliers, and one late part can stop a line.",b:["Planned 12 months ahead with a rolling material requirements plan (forecast, stock, lead times, production plan).","Managed open purchase orders in SAP and aligned delivery schedules with suppliers every two weeks.","Maintained master data for 28 suppliers and tuned MRP parameters: safety time, safety stock, reorder points, EOQ.","Presented supply risks and corrective actions in weekly S&OE meetings; reported OTIF, service level and backorders."],res:">95%",resl:"raw material availability for production",t:["SAP MRP","Supplier management","S&OE","OTIF reporting"]},
- {k:"SPD",n:"Seimitsu",full:"Seimitsu Patterns & Dies",when:"01/2021 – 09/2022",place:"Pune, India",role:"Supply Chain Planner",ch:"800+ components for production, with too much stock on some parts and shortages on others.",b:["Planned requirements via MRP from production plans and customer orders.","Re-set safety stocks, reorder points and lot sizes to balance stock, service and cost.","Cut excess, slow-moving and obsolete stock by adjusting replenishment quantities.","Ran the procure-to-pay steps in SAP: PO follow-up, goods receipt and invoice verification.","Built Power BI KPI reports (coverage, service level, slow movers, OTIF) to find root causes."],res:"4.5 → 6.0",resl:"inventory turnover, with 95% material availability",t:["SAP MRP","Procure-to-pay","Power BI","Master data"]}];
-$('route').innerHTML=jobs.map((j,i)=>`<button class="station" type="button" role="tab" aria-selected="false" data-j="${i}"><i>${esc(j.k)}</i><b>${esc(j.n)}</b><span>${esc(j.when)}</span></button>`).join('');
-const showJob=i=>{const j=jobs[i];
- document.querySelectorAll('.station').forEach(b=>b.setAttribute('aria-selected',String(+b.dataset.j===i)));
- $('detail').innerHTML=`<div><h3 style="font-size:24px">${esc(j.role)}</h3><p class="mute" style="margin:4px 0 14px">${esc(j.full)} · ${esc(j.place)} · ${esc(j.when)}</p><div class="plain"><b>The challenge</b><p style="margin:6px 0 0">${esc(j.ch)}</p></div><p style="margin:16px 0 0;font-weight:700">What I did</p><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
- <div><p style="margin:0;font-weight:700">Result</p><div class="bigres" style="margin-top:4px">${esc(j.res)}</div><p class="mute" style="margin:2px 0 0">${esc(j.resl)}</p><p style="margin:20px 0 0;font-weight:700">Tools and methods</p><div class="chips">${j.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`};
-document.querySelectorAll('.station').forEach(b=>b.addEventListener('click',()=>showJob(+b.dataset.j)));
-showJob(0);
+const menuBtn=$('menu'),links=$('links');
+menuBtn.addEventListener('click',()=>{const o=links.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(o))});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}));
 
-const tabs=document.querySelectorAll('.tab');
-tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));$(x.dataset.p).hidden=!on})}));
-const shots=[["img/powerbi_policy.jpg","Inventory policy: are we holding the right stock?"],["img/powerbi_alerts.jpg","Reorder alerts: what needs action today?"],["img/powerbi_detail.jpg","Part detail: why does this part have this safety stock?"]];
-document.querySelectorAll('#thumbs button').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;$('shotimg').src=shots[i][0];$('shotimg').alt='Power BI page: '+shots[i][1];$('shotcap').textContent=shots[i][1];document.querySelectorAll('#thumbs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)))}));
+let shot=0;
+
+const renderJobs=()=>{$('jobs').innerHTML=T[L].jobs.map(j=>`<div class="timeline-item"><div class="timeline-card"><h3>${esc(j.role)}</h3><div class="org">${esc(j.org)}</div><div class="date">${esc(j.when)}</div><div class="location">${esc(j.place)}</div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`).join('')};
+
+const imgs=["img/powerbi_policy.jpg","img/powerbi_alerts.jpg","img/powerbi_detail.jpg"];
+const showShot=i=>{shot=i;$('shotimg').src=imgs[i];$('shotimg').alt='Power BI: '+T[L].shots[i];$('shotcap').textContent=T[L].shots[i];document.querySelectorAll('#thumbs button').forEach(x=>x.setAttribute('aria-pressed',String(+x.dataset.i===i)))};
+document.querySelectorAll('#thumbs button').forEach(b=>b.addEventListener('click',()=>showShot(+b.dataset.i)));
+
+$('form').addEventListener('submit',async e=>{e.preventDefault();
+ const n=$('f-name').value.trim(),m=$('f-email').value.trim(),sj=$('f-subj').value.trim(),t=$('f-msg').value.trim(),err=$('f-err'),btn=$('f-btn'),mail=$('mail').textContent;
+ if(!n||!t||!/^\S+@\S+\.\S+$/.test(m)){err.style.color='var(--red)';err.textContent=T[L].ferr;return}
+ btn.disabled=true;err.style.color='var(--muted)';err.textContent=T[L].fsend;
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/'+mail,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+   body:JSON.stringify({name:n,email:m,_replyto:m,_subject:sj||T[L].fsub,message:t,_template:'table'})});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok||String(d.success)==='false')throw new Error('send');
+  err.style.color='#2e8b57';err.textContent=T[L].fok;$('form').reset();
+ }catch(_){err.style.color='var(--red)';err.textContent=T[L].ffail(mail)}
+ finally{btn.disabled=false}});
+['f-name','f-email','f-msg'].forEach(id=>$(id).addEventListener('input',()=>{$('f-err').textContent=''}));
 
 
-$('copymail').addEventListener('click',async e=>{try{await navigator.clipboard.writeText($('mail').textContent);e.target.textContent='Copied'}catch(_){e.target.textContent='Select and copy'}});
 
-const inv=p=>{const a=[-39.6968302866538,220.946098424521,-275.928510446969,138.357751867269,-30.6647980661472,2.50662827745924],b=[-54.4760987982241,161.585836858041,-155.698979859887,66.8013118877197,-13.2806815528857],c=[-.00778489400243029,-.322396458041136,-2.40075827716184,-2.54973253934373,4.37466414146497,2.93816398269878],d=[.00778469570904146,.32246712907004,2.445134137143,3.75440866190742],pl=.02425;let q,r;
- if(p<pl){q=Math.sqrt(-2*Math.log(p));return(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5])/((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1)}
- if(p>1-pl){q=Math.sqrt(-2*Math.log(1-p));return-(((((c[0]*q+c[1])*q+c[2])*q+c[3])*q+c[4])*q+c[5])/((((d[0]*q+d[1])*q+d[2])*q+d[3])*q+1)}
- q=p-.5;r=q*q;return(((((a[0]*r+a[1])*r+a[2])*r+a[3])*r+a[4])*r+a[5])*q/(((((b[0]*r+b[1])*r+b[2])*r+b[3])*r+b[4])*r+1)};
-const state={sl:95,cv:.5,lt:3};
-const MEAN=40,Q=80,COST=50,W=52;
-let noise=[];{let s=17;const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<W;i++){const u=Math.max(r(),1e-9),v=r();noise.push(Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v))}}
-const simulate=()=>{const sd=state.cv*MEAN,L=state.lt,z=inv(state.sl/100);
- const ss=Math.max(0,Math.ceil(z*sd*Math.sqrt(L))),rop=MEAN*L+ss;
- let stock=rop+Q/2,pipe=[],pts=[stock],out=0,sum=0;
- for(let w=1;w<=W;w++){pipe=pipe.filter(o=>{if(o.w===w){stock+=o.q;return false}return true});
-  const dem=Math.max(0,Math.round(MEAN+sd*noise[w-1]));
-  if(dem>stock){out++;stock=0}else stock-=dem;
-  const ip=stock+pipe.reduce((a,o)=>a+o.q,0);
-  if(ip<=rop)pipe.push({w:w+L,q:Q});
-  pts.push(stock);sum+=stock}
- return{ss,rop,pts,out,avg:sum/W}};
-const fmt=n=>Math.round(n).toLocaleString('en-US');
-const svg=$('simfig').querySelector('svg');
-let last=null;
-const draw=()=>{const r=last;if(!r)return;const w=svg.clientWidth,h=svg.clientHeight,narrow=w<520;
- const m={l:narrow?6:10,r:narrow?6:118,t:14,b:28};const max=Math.max(...r.pts,r.rop)*1.1||1;
- const x=i=>m.l+i/W*(w-m.l-m.r),y=v=>m.t+(1-v/max)*(h-m.t-m.b);
- let d=`M${x(0)},${y(r.pts[0])}`;for(let i=1;i<=W;i++)d+=`L${x(i)},${y(r.pts[i-1])}L${x(i)},${y(r.pts[i])}`;
- const area=d+`L${x(W)},${y(0)}L${x(0)},${y(0)}Z`;
- const outs=r.pts.map((v,i)=>i>0&&v===0?`<circle cx="${(x(i-1)+x(i))/2}" cy="${y(0)-7}" r="5" fill="#e5352b"/>`:'').join('');
- const lab=(v,t,c,dy)=>narrow?`<text x="${m.l+4}" y="${y(v)-7}" fill="${c}">${t}</text>`:`<text x="${w-m.r+10}" y="${y(v)+5+(dy||0)}" fill="${c}">${t}</text>`;
- const ticks=[0,13,26,39,52].filter((t,i)=>!narrow||i%2===0).map((t,i)=>`<text x="${x(t)}" y="${h-7}" text-anchor="${t===0?'start':t===52?'end':'middle'}" fill="var(--mute)">${t===0?'Start':t===52?'Week 52':'Week '+t}</text>`).join('');
- const close=Math.abs(y(r.rop)-y(r.ss))<20;
- svg.innerHTML=`<path d="${area}" fill="var(--cobalt)" opacity=".10"/>
- <line x1="${m.l}" x2="${w-m.r}" y1="${y(r.rop)}" y2="${y(r.rop)}" stroke="var(--cobalt)" stroke-width="1.5" stroke-dasharray="6 6" opacity=".7"/>
- <line x1="${m.l}" x2="${w-m.r}" y1="${y(r.ss)}" y2="${y(r.ss)}" stroke="#ff6a13" stroke-width="2.5" stroke-dasharray="8 6"/>
- <line x1="${m.l}" x2="${w-m.r}" y1="${y(0)}" y2="${y(0)}" stroke="var(--mute)"/>
- <path class="stockline" d="${d}" fill="none" stroke="var(--cobalt)" stroke-width="3" stroke-linejoin="round"/>${outs}
- ${lab(r.rop,'Reorder point','var(--cobalt)',close?-8:0)}${lab(r.ss,'Safety stock','var(--orangeink)',close?8:0)}${ticks}`};
-const run=()=>{const r=simulate();last=r;
- $('slv').textContent=state.sl+'%';$('ltv').textContent=state.lt+(state.lt===1?' week':' weeks');
- $('o-ss').textContent=fmt(r.ss);$('o-val').textContent=fmt(r.avg*COST)+' €';$('o-so').textContent=r.out;$('o-sv').textContent=Math.round((W-r.out)/W*100)+'%';
- const swing={0.2:'stable',0.5:'medium',0.9:'wild'}[state.cv];
- $('verdict').textContent=r.out===0?`With ${swing} demand and ${state.lt} weeks lead time, a target of ${state.sl}% needs ${fmt(r.ss)} units of safety stock, and the part never ran out this year.`:`With ${swing} demand and ${state.lt} weeks lead time, a target of ${state.sl}% holds ${fmt(r.ss)} units of safety stock, and production still waited in ${r.out} of 52 weeks. Raise the service level to see the trade-off.`;
- draw()};
-const ro=new ResizeObserver(draw);ro.observe($('simfig'));
-$('sl').addEventListener('input',e=>{state.sl=+e.target.value;run()});
-$('lt').addEventListener('input',e=>{state.lt=+e.target.value;run()});
-document.querySelectorAll('#var button').forEach(b=>b.addEventListener('click',()=>{state.cv=+b.dataset.v;document.querySelectorAll('#var button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));run()}));
-$('reset').addEventListener('click',()=>{state.sl=95;state.cv=.5;state.lt=3;$('sl').value=95;$('lt').value=3;document.querySelectorAll('#var button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v==='0.5')));run()});
-run();
+const setLang=l=>{L=l;document.documentElement.lang=l;
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+ try{localStorage.setItem('pd-lang',l)}catch(_){}
+ renderJobs();showShot(shot);if($('f-err').textContent)$('f-err').textContent=''};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+setLang(L);
 }
 </script>
 </body>
